@@ -1,0 +1,9 @@
+# Local design-generation inputs and QA evidence. None are runtime imports.
+artifacts/
+attachments/
+screenshots/
+animation-plans/
+
+# Stale generated output is rebuilt for every deployment.
+.vercel/output/
+.tanstack/

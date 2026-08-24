@@ -1,0 +1,1974 @@
+[
+  {
+    "slug": "sushi",
+    "title": "Why America's Most Expensive Meal Is Getting Cheap",
+    "category": "food",
+    "minutes": 46,
+    "youtubeId": "JAmLnjhHEgQ",
+    "original": true,
+    "latest": true,
+    "views": "228K",
+    "published": "2026-07-26T16:00:07Z",
+    "kicker": "Why omakase is suddenly everywhere",
+    "thesis": [
+      "Omakase is not a luxury trend — it is a preview of the restaurant business model of the future, stress-tested in New York City, the most expensive and competitive restaurant market in the world. Nowhere has sushi been pushed harder, priced higher, or copied faster.",
+      "With no servers, no walk-ins, revenue locked in by reservation before service begins, and profitability in spaces no conventional restaurant could use, omakase has an answer for every pressure that breaks a normal restaurant: rent, labor, marketing, and margin.",
+      "Two of every three sushi restaurants in New York today are omakase — and in this accelerated market, what wins here shapes the future of sushi in America."
+    ],
+    "stats": [
+      {
+        "value": "$180 → $110",
+        "label": "Median price, 2000s → today"
+      },
+      {
+        "value": "27 → 127",
+        "label": "Openings, 2010s → 2020s"
+      },
+      {
+        "value": "43%",
+        "label": "Of NYC omakases now under $100"
+      }
+    ],
+    "takeaways": [
+      "New York City opened 127 omakase-only restaurants between 2020 and 2026 — outnumbering conventional sushi openings (88) over the same period, and nearly five times the 27 omakases that opened in the entire 2010s.",
+      "Masa set the market from the top: opening in Midtown in 2004 at $300 a head, it became the most expensive restaurant in the world — a crown it still holds today at $950 — and in 2009, America’s first three-Michelin-starred sushi restaurant. A decade of prestige defined omakase as fine dining until Sushi Nakazawa broke the market downward in 2013 with 21 courses at $150.",
+      "The average price of an NYC omakase has fallen from $381 in the 2000s to $164 in 2023–2026, and the median now sits at $110 — below Sushi Nakazawa’s disruptive $150 debut price from 2013, despite a decade of inflation.",
+      "Mori — the midpoint of the market — is an 11-seat, $125-per-head counter in SoHo grossing roughly $1.01 million a year at a 22% operating margin from 800 square feet, paying $112 per square foot in rent, about 75% below the neighborhood’s prime retail rates.",
+      "Tsubame — the craft end — is a $250-per-head, 10-seat, fully chef-owned counter in Tribeca running two cooked-to-order seatings a night for a $1.1 million annual run rate at a 15% operating margin — a margin that would be thinner still if the owner paid himself a wage.",
+      "Sushi Kai — the mass-market end — sells a 16-course omakase for $85 under a 75-minute limit, a course landing roughly every five minutes, and has scaled the same fixed menu across three Manhattan locations, built by a chef who spent eight years at Nakazawa.",
+      "The model works by deleting standard restaurant costs: no servers, no walk-ins, revenue locked in by reservation before service begins, and spaces — basements, second floors, backstreets — that conventional restaurants cannot use.",
+      "Failure concentrates in the middle of the market: closure rates run under 6% for omakases priced below $100 and reach zero above $500, but spike to 21–29% in the $200–$499 tier — premium cost structures without either mass volume or elite acclaim."
+    ],
+    "figures": [
+      {
+        "n": "01",
+        "title": "The epicenter",
+        "caption": "Open sushi restaurants in the biggest markets of the West. New York is the largest, most lucrative, and most competitive sushi market outside Asia."
+      },
+      {
+        "n": "02",
+        "title": "The price collapse",
+        "caption": "Cumulative average and median price of all New York City omakases through each era. The average has fallen 57% since the 2000s; the median omakase in the city now costs $110."
+      },
+      {
+        "n": "03",
+        "title": "The boom",
+        "caption": "Omakase-only restaurants opened in New York City by decade. The 2020s have produced nearly five times the openings of the entire 2010s."
+      },
+      {
+        "n": "04",
+        "title": "The takeover",
+        "caption": "New sushi restaurant openings in NYC by era. In the 2020s, omakase-only openings (127) overtook conventional sushi (88) for the first time."
+      },
+      {
+        "n": "05",
+        "title": "The bottom-heavy market",
+        "caption": "Distribution of NYC omakases by price point. Nearly half the market now lives under $100 a head, and more than three quarters under $200."
+      },
+      {
+        "n": "06",
+        "title": "The pinnacle",
+        "caption": "The most expensive fixed-price restaurants in the world, 2025. Sushi holds the crown at both ends: Masa in New York remains the priciest restaurant anywhere at $950 a head."
+      },
+      {
+        "n": "07",
+        "title": "The mid-luxury death zone",
+        "caption": "Closure rate of NYC omakases by price tier. Sub-$100 counters almost never close and the $500-plus elite have lost none — but the $200–$499 middle loses more than one in five."
+      },
+      {
+        "n": "08",
+        "title": "The real-estate arbitrage",
+        "caption": "Commercial rent per square foot in SoHo by space type. Mori pays $112 — office-grade rent in a prime retail neighborhood — because omakase can operate in spaces no conventional restaurant could use."
+      },
+      {
+        "n": "09",
+        "title": "The buildout bypass",
+        "caption": "Typical NYC buildout costs by line item. An omakase skips most of the kitchen infrastructure that costs a full-service restaurant six figures to install."
+      },
+      {
+        "n": "10",
+        "title": "The footprint",
+        "caption": "Retail footprint in square feet. Mori’s upstairs counter runs in 400 square feet — smaller than a single Subway — in a space no conventional restaurant could use."
+      }
+    ],
+    "source": "Figures from the Modern MBA sushi dataset — restaurants across six cities, verified by hand",
+    "hasArticle": true
+  },
+  {
+    "slug": "car-rental",
+    "title": "Nobody Makes Money Renting Cars",
+    "category": "travel",
+    "minutes": 31,
+    "youtubeId": "AM1HJUC7YNg",
+    "original": false,
+    "latest": true,
+    "views": "197K",
+    "published": "2026-07-19T15:45:07Z",
+    "kicker": "Why car rental is such a bad business",
+    "thesis": [
+      "Car rental is not a badly run industry — it is a structurally unprofitable one, and no operator, conglomerate, automaker, or startup has ever changed that. Every ugly part of the customer experience, from the counter upsell to the phantom damage charge, is the visible end of an unfixable balance sheet.",
+      "Avis, Hertz, and Enterprise are not really in the business of renting cars. They are leveraged traders of depreciating assets: they borrow against fleets, earn what rent they can in the narrow window between purchase and resale, and live or die on two numbers — utilization and residual value — set by four cyclical markets none of them control.",
+      "And the fleet everyone calls the industry’s weakness is the only thing keeping it alive. It is a liquid, financeable, sellable asset. The asset-light disruptors who proudly avoided it discovered they had swapped a used-car bet for an insurance bet, and had nothing on the balance sheet when the money ran out."
+    ],
+    "stats": [
+      {
+        "value": "99% → 10%",
+        "label": "Fleet under manufacturer guarantee, 1999 → now"
+      },
+      {
+        "value": "70–90%",
+        "label": "Of every fleet purchase funded by debt"
+      },
+      {
+        "value": "2.5 vs 7.2",
+        "label": "Years a rental CEO lasts vs the S&P"
+      }
+    ],
+    "takeaways": [
+      "The rental car business has margins as low as airlines in good years and as thin as grocery stores in bad ones — and in their best years the companies make more money selling cars than renting them.",
+      "Rental companies are closer to hedge funds that specialize in cars: they buy below retail, borrow 70–90% of the purchase price against the fleet, rent in the narrow window before the depreciation curve catches up, then sell. Everything rides on utilization and residual value.",
+      "Every major brand was passed around as a strategic asset rather than run as a standalone business — Hertz through NBC, United Airlines and Volvo; Avis through Sheraton, Hunt’s and Tropicana’s parent; National between Boeing and HSBC — and every conglomerate offloaded it within years.",
+      "Detroit’s program cars guaranteed buyback prices so rental fleets carried zero depreciation risk, but overproduction — propped up by union Jobs Banks paying laid-off workers 95% of wages to stay home — flooded the used market with identical vehicles and destroyed the residual values the whole system depended on.",
+      "The scheme ended in 2008, when fuel prices sent SUV resale values into free fall, Ford lost more than $1 billion on leases, Chrysler shut its leasing division, and GM and Chrysler went bankrupt the following year.",
+      "The EV bet repeated the same mistake: Hertz ordered 100,000 Teslas and committed to hundreds of thousands more, then every Tesla price cut destroyed the residual value of the used ones. Hertz booked $245 million and $195 million of losses dumping 20,000 then 100,000 EVs, and Avis lost $518 million doing the same.",
+      "Airports are the industry’s only genuinely good venue — captive, price-blind, expense-account customers behind real barriers to entry — but operators hand the airport roughly a tenth of revenue plus minimum annual guarantees. Outside the airport, it is open price war.",
+      "Asset-light did not work either: Getaround was delisted from the NYSE within two years of its 2022 IPO, Zoomcar was booted off the Nasdaq within 18 months, and Turo withdrew its own IPO. Turo is closer to an insurer than a rental company, and insurance costs rise with every additional trip."
+    ],
+    "figures": [
+      {
+        "n": "01",
+        "title": "The carousel",
+        "caption": "Average tenure of rental company chief executives, in years, against the S&P index average. Nobody survives running one of these businesses for long."
+      },
+      {
+        "n": "02",
+        "title": "The leverage",
+        "caption": "Avis fleet value by funding source, in billions. The borrowed share has grown from $4B to $18B while the company’s own cash contribution fell to zero."
+      },
+      {
+        "n": "03",
+        "title": "The backstop vanishes",
+        "caption": "Share of fleet carrying a manufacturer buyback guarantee. Detroit’s program cars absorbed nearly all residual risk in 1999; by 2023 the guarantee had all but disappeared."
+      },
+      {
+        "n": "04",
+        "title": "The liquidity cliff",
+        "caption": "Share of original value a car retains in the used market by age and mileage. Demand collapses after two years, which is why fleets must be sold long before the cars wear out."
+      },
+      {
+        "n": "05",
+        "title": "The volatility",
+        "caption": "Annual swing in the used car market. The market that decides whether a rental company makes or loses money moved 37% in a single year, then reversed."
+      },
+      {
+        "n": "06",
+        "title": "Devalued from above",
+        "caption": "Base Tesla Model 3 sticker price while Hertz held 100,000 used ones. Every cut by the manufacturer destroyed the residual value of the fleet beneath it."
+      },
+      {
+        "n": "07",
+        "title": "The EV disaster",
+        "caption": "Money lost on the falling used value of electric vehicles as the fleets were dumped."
+      },
+      {
+        "n": "08",
+        "title": "The airport moat",
+        "caption": "Share of annual rental revenue grossed at airports. Roughly two thirds of the money comes from the one venue where customers are captive and competitors are kept out."
+      },
+      {
+        "n": "09",
+        "title": "Unscalable",
+        "caption": "Turo gross unit economics: revenue per day against gross profit per car per day after customer acquisition and insurance. Both fall every year as the platform grows."
+      },
+      {
+        "n": "10",
+        "title": "Asset-light, still unprofitable",
+        "caption": "Turo revenue against operating income, in millions. Revenue grew six-fold and the business still could not hold a profit — owning no fleet did not fix the economics."
+      }
+    ],
+    "source": "Figures from company 10-K and 10-Q filings for Avis Budget Group, Hertz Global Holdings, Turo, Getaround and Zoomcar, with used-vehicle data from Manheim and KBB",
+    "hasArticle": true
+  },
+  {
+    "slug": "mlm",
+    "title": "Why MLMs Can't Survive",
+    "category": "services",
+    "minutes": 42,
+    "youtubeId": "_LFOH9PGvv0",
+    "original": false,
+    "latest": true,
+    "views": "173K",
+    "published": "2026-06-28T16:00:14Z",
+    "kicker": "Why almost nobody makes money in an MLM",
+    "thesis": [
+      "In a normal business you make money selling to customers. In an MLM you make money recruiting people who become your customers — and once the seller and the buyer are the same person, revenue can be manufactured rather than earned.",
+      "That works, for a while, because the model runs on information arbitrage. It needs people who cannot easily compare prices, cannot find the product elsewhere, and have no better option for flexible income. Every one of those conditions has been destroyed by the smartphone: price transparency, next-day delivery, and rideshare apps that pay more reliably than a downline ever did.",
+      "The compensation flywheel is the trap. Once it is switched on it cannot be switched off, because the payouts are what hold the sales force together. The company must keep feeding new products, new incentives and new markets into it — which means it can never redirect resources to the thing that would actually save it. Every MLM ends up captured by its own sellers."
+    ],
+    "stats": [
+      {
+        "value": "$15.5B → $0",
+        "label": "Avon market value, 2010s to today"
+      },
+      {
+        "value": "90% vs 1%",
+        "label": "Herbalife sellers at the bottom vs the top"
+      },
+      {
+        "value": "1 in 10,000",
+        "label": "Herbalife distributors who reach the top tier"
+      }
+    ],
+    "takeaways": [
+      "The category did not decline, it was wiped out. Tupperware went bankrupt in 2024, Avon was dissolved the same year, NewAge collapsed two years earlier, Medifast has fallen 96% from nearly $300 to $11 a share, and Herbalife is down over 80%.",
+      "Avon was worth $15.5 billion in the early 2010s and is worth nothing today. Tupperware went from $4.8 billion to $0, and USANA from $1.3 billion to $0.3 billion — an entire industry's market value erased inside fifteen years.",
+      "The earnings distribution is the business model, not a side effect. At Herbalife, 90% of sellers sit in the base tier, 8.6% in the middle, and 1% at the top — and the company's own filings put the odds of reaching the top tier at roughly 1 in 10,000.",
+      "At Tupperware the split was almost identical across fifteen years: 95% consultants in 2005 and 94% in 2018, with the top tier never exceeding 1.2% — stable proportions are what a pyramid produces by design.",
+      "The gap between tiers is the recruitment pitch. Top Herbalife sellers grossed over $311,000 while the base tier grossed a few thousand — a spread that only exists because the money flows up from recruits rather than out from customers.",
+      "The cost of holding the pyramid together rises until it eats the company. Tupperware's commissions and incentives climbed from 49.8% of sales in 2007 to 55.6% by 2019 — more than half of every dollar spent keeping sellers from leaving.",
+      "Regulators priced the practice rather than stopping it: the FTC fined Herbalife $200 million and forced it to tie rewards to verified retail sales, Avon paid $135 million over bribery charges, and Nu Skin was fined in China — and the settlements changed the numbers more than the model.",
+      "Geographic expansion is the tell. When a market catches on, the only move is a new one — which is why Tupperware stayed in Venezuela through hyperinflation, and why seven of every ten dollars eventually came from outside the West."
+    ],
+    "figures": [
+      {
+        "n": "01",
+        "title": "The graveyard",
+        "caption": "Market value of the major MLMs by era, in billions. Not a downturn — an extinction, across every company in the category at once."
+      },
+      {
+        "n": "02",
+        "title": "What $1,000 became",
+        "caption": "Average value of $1,000 invested in MLM stocks by era. The 2015–2019 cohort looked like a winning trade right up until it wasn't."
+      },
+      {
+        "n": "03",
+        "title": "Where the sellers land",
+        "caption": "Herbalife's own distribution of sellers by tier. Nine in ten never leave the bottom, and the shape does not change from year to year."
+      },
+      {
+        "n": "04",
+        "title": "And what they gross",
+        "caption": "Average annual gross for Herbalife's top tier against everyone else. The spread is the recruitment pitch — and it is funded from below."
+      },
+      {
+        "n": "05",
+        "title": "The same shape everywhere",
+        "caption": "Tupperware's seller distribution across fifteen years. Different company, different decade, identical proportions — because the structure produces them."
+      },
+      {
+        "n": "06",
+        "title": "The flywheel eats the company",
+        "caption": "Tupperware's commissions and incentives as a share of sales. Holding the sales force together consumed more than half of every dollar by 2019."
+      },
+      {
+        "n": "07",
+        "title": "Tupperware's long erosion",
+        "caption": "Revenue and operating income through the decades. The peak was 2013, and the profit had already gone before the revenue did."
+      },
+      {
+        "n": "08",
+        "title": "Always a new market",
+        "caption": "Tupperware revenue by region. As the West caught on, growth had to be found somewhere else — the only move a pyramid has left."
+      },
+      {
+        "n": "09",
+        "title": "The settlement",
+        "caption": "Herbalife's U.S. segment before and after the FTC required rewards to be tied to verified retail sales. Revenue held, then decayed once the pandemic bump passed."
+      },
+      {
+        "n": "10",
+        "title": "The activist trade",
+        "caption": "Herbalife's share price through the Ackman short campaign, the FTC investigation and the settlement. The company survived the attack and the model outlived the argument about it."
+      }
+    ],
+    "source": "Figures from company 10-K filings and income disclosure statements, published compensation plans, FTC and SEC enforcement records, and Pershing Square Holdings research on Herbalife",
+    "hasArticle": true
+  },
+  {
+    "slug": "xbox",
+    "title": "How Microsoft Wasted $113 Billion on Xbox",
+    "category": "media",
+    "minutes": 46,
+    "youtubeId": "BJ3PhlQ609w",
+    "original": false,
+    "latest": true,
+    "views": "628K",
+    "published": "2026-06-20T16:00:28Z",
+    "kicker": "Why Xbox lost the console wars",
+    "thesis": [
+      "Xbox never existed to win the console wars. It was built to stop the PlayStation 2 — a non-Windows computer spreading through living rooms — and the strategic goal was defensive from the first dollar. That origin explains everything that followed: a platform willing to buy market share it could not earn, at unit economics no competitor would accept.",
+      "The 360 era proved the approach could work. Then Microsoft mistook the position for a permanent one, launched a console built around television and always-on DRM, and handed Sony a generation before it began. The PS4 outsold the Xbox One roughly two to one, and the gap never closed.",
+      "What replaced the console strategy is the more interesting failure. Microsoft spent $69 billion on Activision Blizzard to become a platform-agnostic publisher, then shuttered the studios that gave anyone a reason to prefer its platform. The division now runs at a 3% margin on subscriptions and microtransactions — monetisation is not a replacement for product, and without competition nobody is forced to remember that."
+    ],
+    "stats": [
+      {
+        "value": "34M vs 92M",
+        "label": "Series X|S vs PS5, lifetime units"
+      },
+      {
+        "value": "$69B",
+        "label": "Paid for Activision Blizzard"
+      },
+      {
+        "value": "3%",
+        "label": "Xbox division profit margin today"
+      }
+    ],
+    "takeaways": [
+      "Xbox launched as a defensive product, not a gaming ambition. Microsoft saw the PlayStation 2 as a non-Windows computer entering the living room, and built a console to stop it — selling the original Xbox at $299 against a $425 build cost, the worst unit economics in the industry.",
+      "Nintendo proved the opposite model in the same generation: it sold fewer GameCubes than Xbox and made money anyway, because it publishes its own games. Its operating margin ran between 17% and 30% through the years Microsoft's gaming division was posting losses.",
+      "The Xbox 360 era was the peak and it was real — the division reached $9.6 billion in revenue by 2012, and Kinect sold 8 million units in 60 days, the fastest-selling consumer electronics device ever recorded at the time.",
+      "It nearly ended in 2007. Hardware failures forced Ballmer to commit over $1 billion to a proactive global recall with extended warranties and free motherboard swaps — a crisis that would have been fatal without Sony's own stumbles on the PS3.",
+      "The Xbox One lost the generation before it launched. Built around television and always-on DRM, it was outsold by the PS4 roughly two to one for the rest of the decade — 47 million against 106 million by 2019.",
+      "The library gap compounded the hardware gap: the PS4 accumulated 670 third-party titles and 70 first-party exclusives by 2019, against 628 and 28 on Xbox One — more than twice the reasons to prefer the other machine.",
+      "Satya Nadella turned the division into a subscription business, and by the numbers it worked — gaming revenue reached $23.5 billion by 2025 and margins beat Sony's for several years despite a far smaller install base. The $69 billion Activision Blizzard purchase completed the shift, making Microsoft the owner of the most-played game on PlayStation.",
+      "The end state is the point of the case: Xbox now runs at a 3% profit margin, sold 34 million consoles against the PS5's 92 million, and has closed studios while shipping ports to rival platforms — rent extracted from a product nobody is compelled to improve."
+    ],
+    "figures": [
+      {
+        "n": "01",
+        "title": "Marginalised",
+        "caption": "Lifetime console unit sales. Two consecutive generations of finishing a distant third, with the current Xbox at roughly a third of the PS5's volume."
+      },
+      {
+        "n": "02",
+        "title": "Bought, not earned",
+        "caption": "Launch price against manufacturing cost. Microsoft entered with the worst unit economics of any console maker — a three-figure loss on every machine sold."
+      },
+      {
+        "n": "03",
+        "title": "Nintendo's answer",
+        "caption": "Operating profit margin across the three gaming divisions. Nintendo publishes its own games, so it profits from the first title sold regardless of hardware volume."
+      },
+      {
+        "n": "04",
+        "title": "The 360 peak",
+        "caption": "Xbox division revenue and operating income through the 360 era. Four consecutive years of losses, then genuine profitability once the install base and Xbox Live matured."
+      },
+      {
+        "n": "05",
+        "title": "Neck and neck",
+        "caption": "Cumulative global console sales through the seventh generation. The 360 led for years before the Wii and PS3 caught it — the closest the console wars ever got."
+      },
+      {
+        "n": "06",
+        "title": "Crushed",
+        "caption": "Cumulative sales of the Xbox One against the PS4. The generation was decided at the announcement keynote, and the gap widened every year after."
+      },
+      {
+        "n": "07",
+        "title": "Twice the reasons to leave",
+        "caption": "Games available on each platform by 2019. The exclusives gap is the one that matters — 70 first-party PS4 titles against 28 on Xbox One."
+      },
+      {
+        "n": "08",
+        "title": "The subscription pivot",
+        "caption": "Microsoft gaming division revenue and operating income under Satya Nadella. Revenue tripled and the division became reliably profitable — while console sales collapsed."
+      },
+      {
+        "n": "09",
+        "title": "Winning on paper",
+        "caption": "Operating margin of the two gaming divisions. Microsoft beat Sony on margin for years on a far smaller install base — which is precisely why the console stopped mattering internally."
+      },
+      {
+        "n": "10",
+        "title": "The collapse",
+        "caption": "Cumulative sales of the current generation. A third consecutive loss, and the widest gap yet — the console is now a delivery mechanism for a subscription rather than a product being fought over."
+      }
+    ],
+    "source": "Figures from Microsoft, Sony and Nintendo annual reports and 10-K filings, platform sales data, and published console teardown cost estimates, inflation-adjusted where noted",
+    "hasArticle": true
+  },
+  {
+    "slug": "asian-airlines",
+    "title": "Why U.S. Airlines Stopped Caring",
+    "category": "travel",
+    "minutes": 38,
+    "youtubeId": "yXlKVghVQbo",
+    "original": false,
+    "latest": true,
+    "views": "128K",
+    "published": "2026-06-13T16:30:16Z",
+    "kicker": "Why Asian airlines are so much better",
+    "thesis": [
+      "Asian carriers are not more generous, better managed, or culturally predisposed to hospitality. They are better because nothing else is available to them: home markets too small to fly domestically, no credit card economy to fall back on, and a government that treats the airline as national infrastructure — a tourism engine, a trade artery, a diplomatic instrument. Service is not a courtesy there. It is the product being sold to the world.",
+      "American carriers are paid to do something else entirely. Strip the co-branded credit card revenue out of a U.S. airline and most of them lose money flying passengers — the flight is the loss leader that makes the card worth having, and the cabin is a cost centre inside a bank.",
+      "The uncomfortable part is that American carriers are not underfunded. They spend a larger share of revenue on labor than any Asian airline does, hold protected market share at hubs no competitor can enter, and still finish near the bottom on margin. This is not a resource problem. It is a culture that has never had to compete on the thing you experience."
+    ],
+    "stats": [
+      {
+        "value": "$5.8B → −$2.4B",
+        "label": "Delta's profit, minus the credit card"
+      },
+      {
+        "value": "2.7% vs 18.5%",
+        "label": "Operating margin, American vs Qatar"
+      },
+      {
+        "value": "$4.50 vs $34",
+        "label": "Departure fee the airport keeps, U.S. vs Changi"
+      }
+    ],
+    "takeaways": [
+      "Strip out loyalty and co-branded credit card revenue and the American industry inverts: Delta falls from $5.8 billion in operating income to a $2.4 billion loss, American from $1.5 billion to a $4.7 billion loss, and Southwest from $0.4 billion to a $2.2 billion loss. The flying is what makes the card worth carrying.",
+      "Delta alone books $8.2 billion a year selling miles to banks — more than Emirates, Qatar Airways and Etihad received in state funding across an entire decade combined.",
+      "On operating margin the ranking is close to inverted: Qatar Airways at 18.5%, Emirates at 17.4% and EVA Air at 15.4%, against United at 8.0% and American at 2.7% — the carrier with the largest fleet and workforce on earth finishing last.",
+      "It is not that Americans spend less on people. American spends 32.2% of revenue on salaries and benefits and United 29.9%, against Starlux at 12.1%, Qatar Airways at 13.5% and Emirates at 14.2%. Union contracts assign the best routes by hire date rather than performance, so the money buys seniority instead of service.",
+      "Asian carriers have no domestic market to retreat into. Singapore Airlines, Cathay Pacific, Emirates and EVA Air earn 100% of passenger revenue internationally, while Southwest earns 96% domestically and American 71% — one set of airlines competes globally every day, the other mostly does not.",
+      "Widebody fleets turn passengers into freight capacity: cargo is 28% of revenue at EVA Air, 25% at China Airlines and 21% at Qatar Airways, against 3% at United and 2% at Delta and American, whose narrowbody-heavy fleets have nowhere to put a pallet.",
+      "American carriers are not competing at home either — Delta, American and United each operate 16 to 18 fortress hubs where they hold 70% or more of the gates and slots, while every leading Asian carrier runs one or two.",
+      "The airports tell the same story. A passenger leaving Changi pays roughly $56 and the airport keeps $34; in the United States the Passenger Facility Charge that actually reaches the terminal has been capped at $4.50 for twenty-five years, so American airports borrow against municipal bonds while Gulf and Asian states simply build."
+    ],
+    "figures": [
+      {
+        "n": "01",
+        "title": "The lifeline",
+        "caption": "Operating income of every major U.S. airline in 2025, with and without loyalty and credit card revenue. Without the card, the industry does not make money carrying people."
+      },
+      {
+        "n": "02",
+        "title": "The moat",
+        "caption": "Annual revenue from credit cards and mileage sales. This is close to pure profit, and no airline outside the United States has access to anything like it."
+      },
+      {
+        "n": "03",
+        "title": "Dwarfed",
+        "caption": "Gulf state funding of their airlines across 2003–2014, against what U.S. carriers earned from loyalty programs across 2018–2025. The subsidy argument is smaller than the thing it complains about."
+      },
+      {
+        "n": "04",
+        "title": "The margin ranking",
+        "caption": "Operating margin by carrier, FY2025. The airlines with the best product also make the most per dollar of revenue — and the largest American carrier finishes last."
+      },
+      {
+        "n": "05",
+        "title": "Whose airline is it",
+        "caption": "Share of each leading foreign carrier owned by its state. Even the fully private ones in Japan and Taiwan operate in step with national priorities."
+      },
+      {
+        "n": "06",
+        "title": "Nowhere to hide",
+        "caption": "Share of each carrier's passenger revenue earned on international routes. Asian carriers face global competition on every flight; American carriers mostly do not."
+      },
+      {
+        "n": "07",
+        "title": "Labor is not the excuse",
+        "caption": "Salaries and benefits as a percentage of revenue. American carriers spend the most on staff and deliver the least — seniority rules assign the best routes by hire date, not performance."
+      },
+      {
+        "n": "08",
+        "title": "Freight beneath your feet",
+        "caption": "Cargo as a share of revenue. Widebody fleets carry pallets under the passengers already on board; narrowbody American fleets have no room for it."
+      },
+      {
+        "n": "09",
+        "title": "Fortress hubs",
+        "caption": "Number of airports each carrier holds as a fortress hub, controlling gates, counters and slots. Protection at this scale removes the pressure to compete on product."
+      },
+      {
+        "n": "10",
+        "title": "The fee that never arrives",
+        "caption": "Departure fees charged to an economy passenger against what the airport actually keeps. American airports collect the least of what is charged, then borrow against municipal bonds to build."
+      }
+    ],
+    "source": "Figures from carrier annual reports and 10-K filings, IATA and government aviation statistics, airport authority disclosures, and national GDP accounts",
+    "hasArticle": true
+  },
+  {
+    "slug": "chipotle",
+    "title": "How A Single Hedge Fund Killed Chipotle",
+    "category": "food",
+    "minutes": 46,
+    "youtubeId": "2vibT_eZdD4",
+    "original": false,
+    "latest": true,
+    "views": "462K",
+    "published": "2026-06-06T16:00:17Z",
+    "kicker": "Why Chipotle got so much worse",
+    "thesis": [
+      "Chipotle did not decline because a chef lost the recipe or an executive made a bad call. It was systematically re-engineered — by one activist hedge fund, over ten years — from a company that competed on generosity into a company that competes on extraction.",
+      "The mechanism was mundane and entirely legal: take a board seat during a crisis, install an operator from the industry you are copying, then convert food into margin one basis point at a time. Food cost fell from 35% of sales to under 30%, restaurant margins doubled, and the difference showed up in the bowl.",
+      "Pershing Square turned $1.2 billion into $3 billion and left before the bill arrived. What remains is a chain with record margins, falling customer visits, and no obvious way to win back the people it spent a decade charging more to feed less."
+    ],
+    "stats": [
+      {
+        "value": "$480 → $3,016",
+        "label": "Share price, Ackman in → peak"
+      },
+      {
+        "value": "35% → 29.6%",
+        "label": "Food cost as a share of sales"
+      },
+      {
+        "value": "+8.7% → −4.9%",
+        "label": "Customer visits, 2024 → 2025"
+      }
+    ],
+    "takeaways": [
+      "McDonald's incubated Chipotle and then sold the entire position, taking it from a single Denver store to over 500 before spinning it out in the 2006 IPO for roughly $1.1 billion — one of the most profitable exits in fast food history, and one the company itself later called a mistake.",
+      "Chipotle was not merely popular, it was the best operator in the category: restaurant-level operating margins of 26.6% in 2010, ahead of Panera, Taco Bell and McDonald's, on average annual store revenue of $2.5 million — matching McDonald's from a fraction of the footprint.",
+      "A thousand dollars invested at the 2006 IPO was worth $31,109 by 2014, and the share price climbed from $57.50 to $690.31 in eight years without a single price-driven margin push.",
+      "The 2015 foodborne illness outbreaks were the largest at any American restaurant chain in fifteen years, sickening more than 500 people, and same-store sales went from +16% to −30% in five quarters — a collapse that had nothing to do with strategy and everything to do with an hourly workforce of 60,000 people.",
+      "Bill Ackman did not need a majority. Because institutional investors held over 95% of the stock and three index funds alone held roughly 30%, control required flipping a handful of phone calls — and he had already deposed 9 CEOs across other companies since 2007.",
+      "Chipotle replaced its chief executive in 2.5 months, against a Fortune 500 norm of six to twelve and peer searches running as long as 13.5 months — the clearest evidence that the successor had been chosen well before the seat was vacant.",
+      "The turnaround was a cost story wearing a growth costume: food cost fell from 35.0% of sales in 2016 to 29.5% by 2023 while restaurant-level margins went from 12.8% to 26.7%, delivered through 15% price increases and portion control rather than new demand.",
+      "The extraction has now hit its limit. Same-store sales turned negative in 2025 and transactions fell as much as 4.9% in a quarter, while Ackman exited with $3 billion on a $1.2 billion position — having sold 85% of it, including 22% at all-time highs weeks before the stock fell."
+    ],
+    "figures": [
+      {
+        "n": "01",
+        "title": "The golden age",
+        "caption": "Chipotle's year-end share price from the 2006 IPO through 2014, before any activist involvement. The stock rose twelve-fold on generosity, not margin engineering."
+      },
+      {
+        "n": "02",
+        "title": "The best operator in the category",
+        "caption": "Restaurant-level operating margins across the industry in 2010. Chipotle led every peer, including the chain that had incubated it."
+      },
+      {
+        "n": "03",
+        "title": "The black swan",
+        "caption": "People sickened in the largest foodborne illness outbreaks at American restaurant chains. Chipotle's 2015 outbreaks were the worst in over a decade."
+      },
+      {
+        "n": "04",
+        "title": "The crash",
+        "caption": "Same-store sales by quarter through the outbreaks. Five quarters took the business from its best growth in years to its worst decline ever."
+      },
+      {
+        "n": "05",
+        "title": "The executioner",
+        "caption": "Months the incumbent chief executive survived after Ackman took a position, across his other campaigns. Chipotle's founder was not an exception to a pattern — he was the pattern."
+      },
+      {
+        "n": "06",
+        "title": "Unprecedented speed",
+        "caption": "Duration of chief executive searches at large companies, in months. Chipotle named its successor in 2.5 — faster than every peer, and faster than a genuine search allows."
+      },
+      {
+        "n": "07",
+        "title": "Shrinkflation",
+        "caption": "Food cost as a share of sales against restaurant-level profit margin. The margin recovery is not new demand — it is the same revenue with less food in it."
+      },
+      {
+        "n": "08",
+        "title": "The digital pivot",
+        "caption": "Digital orders as a share of annual sales. The channel Ackman pushed went from a rounding error to nearly half the business in five years, then plateaued."
+      },
+      {
+        "n": "09",
+        "title": "The customer answers back",
+        "caption": "Same-store sales and transaction growth by quarter. Visits turned negative before sales did — customers left before the price increases stopped working."
+      },
+      {
+        "n": "10",
+        "title": "Payday",
+        "caption": "Pershing Square by position: capital invested against realised profit or loss, in billions. Chipotle did not merely perform — it covered the Valeant catastrophe."
+      }
+    ],
+    "source": "Figures from Chipotle Mexican Grill 10-K and 10-Q filings, Pershing Square Holdings annual reports, McDonald's filings, and CDC outbreak records",
+    "hasArticle": true
+  },
+  {
+    "slug": "chinese-evs",
+    "title": "Why the West Can't Build a Cheap EV",
+    "category": "travel",
+    "minutes": 35,
+    "youtubeId": "UhhZu0ZHdw4",
+    "original": false,
+    "latest": true,
+    "views": "232K",
+    "published": "2026-05-23T16:00:39Z",
+    "kicker": "Why Chinese EVs are so far ahead",
+    "thesis": [
+      "A gas car is an assembly job. Roughly 30,000 parts arrive from hundreds of suppliers, and the automaker's real skill is coordination — buy in bulk, bolt together, sell to a dealer, book the revenue at the factory gate. Every layer of that chain takes a margin, and the customer pays for all of them.",
+      "An electric car does not work that way. There are a fraction of the parts, the vehicle is a software-led system rather than a mechanical assembly, and the advantage goes to whoever owns the battery, the chips and the code. Vertical integration stops being a strategic choice and becomes the entry requirement.",
+      "China built for that world and the West built for the previous one. The result is visible wherever both are allowed to compete: in Brazil, Thailand and Australia, Chinese brands take the overwhelming majority of EV sales. In the United States and Europe they are simply not permitted in — which is a verdict on the product, not a defence of it."
+    ],
+    "stats": [
+      {
+        "value": "$25,000 vs $79,500",
+        "label": "Cheapest to priciest top-10 EV maker"
+      },
+      {
+        "value": "1,663 vs 560",
+        "label": "Outsourced parts, F-150 vs Tesla Model Y"
+      },
+      {
+        "value": "80% vs 10%",
+        "label": "U.S. tariff on Chinese EVs vs gas cars"
+      }
+    ],
+    "takeaways": [
+      "The price gap is not marginal. The ten largest EV makers run from $25,000 at Geely's Zeekr to $79,500 at BMW, with BYD at $35,000 for 286 miles of range — the same range as a Volkswagen costing $52,500.",
+      "A gas car is an assembly job: roughly 30,000 individual parts, of which the automaker makes almost none. A Ford F-Series outsources 1,663 components and builds 317 in-house; a Toyota RAV4 outsources 1,419.",
+      "Electric vehicles invert that ratio. A Tesla Model Y outsources 560 components and builds 1,040 in-house, and BYD's Seal outsources just 330 against 1,320 — the supplier margin stack that inflates a gas car simply is not there.",
+      "The supplier layer is enormous and it takes its cut from every car: Bosch, Denso, Magna and Continental together bill over $200 billion a year, all of it embedded in the sticker price of vehicles their customers merely assemble.",
+      "Tesla was profitable before it sold a profitable car. It booked $2.76 billion in 2024 from selling clean energy credits to legacy automakers, who spent $3.68 billion buying them — the incumbents were financing their own disruptor.",
+      "State backing is the norm, not the Chinese exception. Ford alone took $5.9 billion in U.S. Department of Energy loans against Tesla's $470 million, and every major automaker in Germany, Japan, Korea and America was built behind decades of tariffs and subsidies.",
+      "Where the money went differs entirely. China spent $104.7 billion on sales tax exemptions and $26.2 billion on charging infrastructure; the United States spent $72.4 billion on buyer rebates and $1.5 billion on charging — demand subsidies against industrial ones.",
+      "In markets that allow both, it is not close: Chinese brands take 154,200 of 192,700 EV sales in Brazil and 122,800 of 144,400 in Thailand. The United States answers with an 80% tariff on Chinese electric vehicles against 10% on gas cars — a tariff written for one product."
+    ],
+    "figures": [
+      {
+        "n": "01",
+        "title": "More for less",
+        "caption": "Average selling price of the top ten EV makers, with range. The three cheapest are Chinese and deliver the same distance as cars costing twice as much."
+      },
+      {
+        "n": "02",
+        "title": "The Chinese wave",
+        "caption": "Top ten EV makers by global sales volume. BYD alone sells more than the next three combined."
+      },
+      {
+        "n": "03",
+        "title": "Buy over make",
+        "caption": "Components in America's bestselling gas cars, split by who makes them. The automaker builds a fifth of the vehicle and buys the rest."
+      },
+      {
+        "n": "04",
+        "title": "Electric inverts it",
+        "caption": "The same split for electric vehicles. EV makers build most of the car themselves — there is no supplier margin stack to pay for."
+      },
+      {
+        "n": "05",
+        "title": "The layer you pay for",
+        "caption": "Annual revenue of the Tier 1 suppliers that build gas cars. Every dollar here is a margin embedded in a vehicle someone else badges."
+      },
+      {
+        "n": "06",
+        "title": "Financing the disruptor",
+        "caption": "Tesla revenue from selling clean energy credits, against what legacy automakers spent buying them. The incumbents paid for the company that displaced them."
+      },
+      {
+        "n": "07",
+        "title": "Everyone takes state money",
+        "caption": "U.S. Department of Energy loans granted for electric vehicle programmes, 2009–2011. The largest recipient was Ford, not Tesla."
+      },
+      {
+        "n": "08",
+        "title": "Where the subsidies went",
+        "caption": "Government support to accelerate EV adoption, 2009–2023. China funded the supply side and the infrastructure; America funded the buyer."
+      },
+      {
+        "n": "09",
+        "title": "Where both compete",
+        "caption": "EV sales by automaker origin in open markets. Given the choice, buyers pick the Chinese car roughly four times out of five."
+      },
+      {
+        "n": "10",
+        "title": "A tariff written for one product",
+        "caption": "Import tariffs on foreign cars by type. Most countries tax gas and electric alike; the United States, the EU and India do not."
+      }
+    ],
+    "source": "Figures from automaker annual reports and 10-K filings, Tier 1 supplier disclosures, national registration and customs data, U.S. Department of Energy loan records, and published teardown component counts",
+    "hasArticle": true
+  },
+  {
+    "slug": "movie-theaters",
+    "title": "Why Movie Theaters Don't Make Money From Movies",
+    "category": "media",
+    "minutes": 31,
+    "youtubeId": "yAVtDyK4_Vs",
+    "original": false,
+    "latest": true,
+    "views": "155K",
+    "published": "2026-04-11T16:30:23Z",
+    "kicker": "Why movie theaters survive off popcorn",
+    "thesis": [
+      "A movie theater does not sell you a film. It rents you a seat it cannot store, in a building it cannot move, to watch a product it does not own and cannot price — and then it hands more than half the ticket back to the studio that made it.",
+      "The economics are almost exactly an airline's: capital-intensive, perishable inventory, a one-sided supply chain, and constant reinvestment just to hold position. Revenue is determined by territory rather than product, so the winners are whoever claimed the best real estate first and can service the debt they took on to do it.",
+      "Which leaves concessions doing the actual work. Food, drink and advertising are roughly half of revenue at every major chain, and the margins there are what keep the doors open. The film is the loss leader; the popcorn is the business."
+    ],
+    "stats": [
+      {
+        "value": "60% vs 40%",
+        "label": "Disney's take of the ticket vs the theater's"
+      },
+      {
+        "value": "45%",
+        "label": "Of AMC revenue that is not tickets"
+      },
+      {
+        "value": "$17.04 + $10.36",
+        "label": "Average AMC ticket and concession spend"
+      }
+    ],
+    "takeaways": [
+      "The studio takes the larger half. Disney keeps 60% of domestic ticket revenue, Warner Bros and Universal 55%, Sony and Paramount 53%, and only A24 drops to 45% — the theater is a distribution channel that pays for the privilege.",
+      "The split worsens the bigger the film. On Oppenheimer the theaters kept $149 million of $331 million domestic, and on The Force Awakens $235 million of $652 million — roughly 36% of the movie everyone actually turned up for.",
+      "So the food carries the business: concessions, merchandise and advertising are 45% of revenue at AMC, 50% at Cinemark, 47% at Marcus and 56% at Cineplex. Average AMC customer spend is $17.04 on the ticket and $10.36 on everything else.",
+      "Margins are thin even so. The median operating margin across the global chains runs 3% at AMC and 10% at Regal, against 10% at Delta and 12% at Southwest — the comparison the industry least wants to make is to an airline, and the airline wins.",
+      "The industry shrank by more than half without anyone noticing. North America went from 11,368 active theaters in 1980 to 5,410 today, while attendance fell from a 2002 peak of 1.57 billion admissions to 769 million.",
+      "Prices absorbed the difference. The average ticket went from $2.69 in 1980 to $11.31 today, and AMC now earns more revenue from fewer people — $4.53 billion on 152 million admissions in 2024, against $4.16 billion on 253 million in 2018.",
+      "It is a territory business, not a product business. AMC and Regal hold 777 and 763 screens in California alone, against a combined 207 in Georgia — the chains that claimed prime retail in the 1990s became permanent anchor tenants nobody can dislodge.",
+      "All of it runs on borrowed money. AMC has raised $7.6 billion in debt against $7.1 billion in equity across its life, and only 31% of its capital has ever come from investors — which is why the meme-stock share sale of 2021, 250 million shares for $1.88 billion, mattered more than any film that year."
+    ],
+    "figures": [
+      {
+        "n": "01",
+        "title": "The studio takes the bigger half",
+        "caption": "Share of domestic ticket revenue typically kept by the studio. The theater sells the seat and keeps the smaller portion of the price on it."
+      },
+      {
+        "n": "02",
+        "title": "Worse on the films that matter",
+        "caption": "Domestic box office split on two of the biggest releases of the past decade. The theater's share falls exactly when attendance is highest."
+      },
+      {
+        "n": "03",
+        "title": "The popcorn is the business",
+        "caption": "Share of revenue that is food, beverage, merchandise and advertising. Roughly half of every chain's income has nothing to do with the film."
+      },
+      {
+        "n": "04",
+        "title": "What each customer is worth",
+        "caption": "Average spend per customer by chain, split between the ticket and everything bought alongside it."
+      },
+      {
+        "n": "05",
+        "title": "Thinner than an airline",
+        "caption": "Median annual operating margin, 2014–2024. The theater chains sit at or below the industry they most resemble."
+      },
+      {
+        "n": "06",
+        "title": "Half the industry disappeared",
+        "caption": "Active theaters in North America against films released. The screen count halved while the release slate barely moved."
+      },
+      {
+        "n": "07",
+        "title": "Fewer people, higher prices",
+        "caption": "North American admissions against the average ticket price. Attendance halved from the 2002 peak and the price more than doubled to cover it."
+      },
+      {
+        "n": "08",
+        "title": "More money from fewer people",
+        "caption": "AMC domestic attendance against U.S. revenue. The company now earns more than it did in 2018 from forty percent fewer customers."
+      },
+      {
+        "n": "09",
+        "title": "A territory business",
+        "caption": "Screens held by the two largest chains in each state, with that state's box office. Revenue follows real estate claimed in the 1990s, not programming."
+      },
+      {
+        "n": "10",
+        "title": "Built on borrowed money",
+        "caption": "Lifetime capital raised by the global chains, debt against equity. AMC alone carries $7.6 billion of debt — more than it has ever raised from investors."
+      }
+    ],
+    "source": "Figures from AMC, Cineworld, Cineplex, Marcus, CGV and PVR Inox annual reports and 10-K filings, box office gross reporting, and United States v. Paramount Pictures (1948)",
+    "hasArticle": true
+  },
+  {
+    "slug": "moneyball",
+    "title": "How Wall Street Ruined Your Favorite Snacks",
+    "category": "food",
+    "minutes": 25,
+    "youtubeId": "evArab8oOoo",
+    "original": false,
+    "latest": true,
+    "views": "146K",
+    "published": "2026-03-01T17:00:54Z",
+    "kicker": "Why your favorite brands got so much worse",
+    "thesis": [
+      "The brands you grew up with did not drift. They were re-engineered, on purpose, by companies that discovered around 2011 that you could grow earnings without selling more of anything — reformulate, shrink, raise the price, and let the spreadsheet do the rest.",
+      "The instrument was cost-cutting rebranded as sophistication. Hershey's, Kellogg's, General Mills and Kraft Heinz each ran back-to-back efficiency programmes for a decade, and each paid out record dividends while doing it. Kraft Heinz cut $1.75 billion a year and paid shareholders $10.9 billion in the same period.",
+      "It works, and that is the problem. Volumes fall, prices rise faster, earnings hit target, and the executives who ran the play get promoted. What none of it produces is a new product anybody wants — which is why these companies now grow by buying brands rather than building them."
+    ],
+    "stats": [
+      {
+        "value": "$1.3B → $4.9B",
+        "label": "Hershey dividends, 1990s vs 2020s"
+      },
+      {
+        "value": "−4% vs +7%",
+        "label": "Hershey volume vs price change, 2025"
+      },
+      {
+        "value": "$15B",
+        "label": "Kraft Heinz brand value written off in 2018"
+      }
+    ],
+    "takeaways": [
+      "Hershey's used to grow by inventing things. Between 1995 and 2006 it launched product after product and revenue climbed from $3.6 billion to $4.9 billion, with operating margins swinging between 8% and 20% — volatile, because innovation is volatile.",
+      "After 2011 the pattern inverts. Revenue climbed from $6.1 billion to $11.2 billion, but the growth came from acquisitions — Krave, BarkTHINS, Amplify, Pirate's, ONE, Dot's, Weaver, SourStrips — rather than anything invented in-house.",
+      "The clearest tell is volume against price. Hershey's raised prices 7% in 2009, 6% in 2011, 9% in 2023 and 7% in 2025 while unit volumes fell 1%, 2% and 4% — record earnings on fewer products sold.",
+      "Kellogg's ran the identical play: annual price increases of up to 12% against volume declines reaching 10%, and three consecutive efficiency programmes — Keebler Integration, Project K, Deploy for Growth — spanning twenty years.",
+      "Cost-cutting funded the payouts rather than the products. Kellogg's saved $470 million a year under Project K and paid $3.6 billion in dividends over the same window; General Mills saved $600 million under Project Catalyst and paid $4.35 billion.",
+      "Kraft Heinz is the pure form. Zero-based budgeting cut $1.75 billion a year while the company paid out $10.9 billion in dividends — and in 2018 it wrote down $15 billion of brand value, booking a $10.2 billion operating loss.",
+      "Marketing tells the same story in reverse. Hershey's advertising spend more than doubled from $255 million in 2009 to $562 million by 2015 — the spending moved from making products better to persuading people the smaller ones were fine.",
+      "The payout shift is the whole thesis in one number: Hershey's paid shareholders $1.3 billion across the 1990s and $4.9 billion in the 2020s, while unit volumes went backwards."
+    ],
+    "figures": [
+      {
+        "n": "01",
+        "title": "When Hershey's still invented things",
+        "caption": "Revenue and operating income through the high-intensity product era. Growth came from launching things, and it was lumpy because invention is lumpy."
+      },
+      {
+        "n": "02",
+        "title": "Volatile, because innovation is",
+        "caption": "Hershey's revenue growth against operating margin before 2011. Two years of decline sit inside a decade of genuine product development."
+      },
+      {
+        "n": "03",
+        "title": "Growth by acquisition",
+        "caption": "Hershey's revenue and operating income after 2011, annotated by what it bought. Every step up is a purchase, not a launch."
+      },
+      {
+        "n": "04",
+        "title": "Less sold, more charged",
+        "caption": "Hershey's annual change in unit volume against price. Since 2019 the price line runs well above the volume line — record earnings on fewer products."
+      },
+      {
+        "n": "05",
+        "title": "Kellogg's ran the same play",
+        "caption": "Annual volume change against price change. The gap widens through the 2010s and never closes — 12% price against 10% volume decline at the extreme."
+      },
+      {
+        "n": "06",
+        "title": "Cutting to pay the dividend",
+        "caption": "Annual cost savings from each efficiency programme against total dividends paid in the same period. The savings never funded a product."
+      },
+      {
+        "n": "07",
+        "title": "The Kraft Heinz reckoning",
+        "caption": "Revenue and operating income after the merger. Flat revenue for a decade, then a $15 billion write-down of brand value in 2018."
+      },
+      {
+        "n": "08",
+        "title": "General Mills buys its growth",
+        "caption": "Revenue and operating income, annotated by acquisition. Annie's, EPIC, Blue Buffalo, Tyson Pet Foods, Fera, Whitebridge — growth purchased rather than made."
+      },
+      {
+        "n": "09",
+        "title": "Persuasion replaced product",
+        "caption": "Hershey's annual advertising spend. It more than doubled after 2011 — the money moved from making the thing better to explaining that it still was."
+      },
+      {
+        "n": "10",
+        "title": "Who the money went to",
+        "caption": "Hershey's dividends paid by era. Nearly four times more to shareholders in the 2020s than the 1990s, while unit volumes went backwards."
+      }
+    ],
+    "source": "Figures from Hershey, Kellanova, General Mills and Kraft Heinz 10-K filings and investor presentations, covering 1995 to 2025",
+    "hasArticle": true
+  },
+  {
+    "slug": "ai-bubble",
+    "title": "Why OpenAI Can't Survive",
+    "category": "tech",
+    "minutes": 29,
+    "youtubeId": "s-nU3gSUeuQ",
+    "original": false,
+    "latest": true,
+    "views": "145K",
+    "published": "2026-02-23T17:01:19Z",
+    "kicker": "Why the AI boom is the dot-com bubble again",
+    "thesis": [
+      "Every layer of the AI stack has a dot-com counterpart, and the resemblance is structural rather than superficial. Applications sit on gateways, gateways sit on operating systems, those sit on specialised chips, which sit on datacenters, which sit on power. In 1999 the money piled into the bottom of that stack faster than demand arrived at the top, and the bottom is where the bankruptcies happened.",
+      "What has changed is where the pumping occurs. The dot-com bubble inflated in public markets, so retail investors absorbed the fall. This one has inflated almost entirely in private rounds — a single Series E now averages more than the median tech IPO raised in the 1990s — which means the losses are concentrated, opaque, and not yet marked to market.",
+      "The uncomfortable comparison is not Pets.com. It is Netscape: the category-defining pioneer that invented the market, commanded the users, and was swallowed by the platforms it had to run on. OpenAI occupies the same position in the same stack, and no amount of capital has yet bought it a moat."
+    ],
+    "stats": [
+      {
+        "value": "$335B vs $37B",
+        "label": "Private funding vs revenue, top 50 AI startups"
+      },
+      {
+        "value": "$12M → $1.2B",
+        "label": "Median round, Series A vs Series E"
+      },
+      {
+        "value": "$500B",
+        "label": "Proposed public cost of Stargate"
+      }
+    ],
+    "takeaways": [
+      "The top 50 AI startups of the 2020s have raised $335 billion in private funding against $37 billion of combined revenue — a nine-to-one gap, where the 1990s dot-com cohort actually earned more than it raised.",
+      "The bubble moved from public markets to private ones. A median Series E round in AI now raises $1.2 billion, more than the median tech IPO of the 1990s raised in total, which means retail investors are not holding the risk this time — and the positions are not marked to market.",
+      "OpenAI is running Netscape's exact arc at a thousand times the scale: revenue from $28 million to $12.3 billion in three years, and losses widening alongside it to $11 billion — a category-defining pioneer dependent on the platforms it must run on.",
+      "Netscape commanded 90% browser market share and still lost, because it depended on an operating system owned by a competitor. Every LLM today sits on someone else's cloud, someone else's chips, and someone else's app store.",
+      "The shovel sellers win first and lose last: NVIDIA revenue went from $27 billion in 2023 to $130.5 billion in 2025, mirroring Cisco, which peaked at $40.9 billion in 2001 and never regained its position.",
+      "Exodus Communications is the warning at the infrastructure layer — revenue climbed every year to $2 billion in 2001, and the company went bankrupt that same year with a $6.7 billion loss and datacenters full of hardware nobody needed.",
+      "Capital expenditure at this scale is affordable for the funders, which is the danger: against revenue of $639 billion at Amazon, $416 billion at Apple and $385 billion at Google, AI spending of $72 to $125 billion a year is a rounding error they can sustain long past the point where it stops paying back.",
+      "The pitch has now moved to the public purse, with the proposed $500 billion Stargate supercomputer framed as a matter of national security — the same argument the 1996 Telecommunications Act made for fiber, which ended in WorldCom's $88 billion collapse and Global Crossing's bankruptcy."
+    ],
+    "figures": [
+      {
+        "n": "01",
+        "title": "The private pump",
+        "caption": "Aggregate private funding raised by the top 50 unicorn startups of each decade, against their combined revenue. The 2020s AI cohort has raised nine times what it earns."
+      },
+      {
+        "n": "02",
+        "title": "Rounds without end",
+        "caption": "Median funding per round for the top 50 unicorns of each decade. A Series E in the AI era raises more than most dot-com companies raised at IPO."
+      },
+      {
+        "n": "03",
+        "title": "Where the pumping moved",
+        "caption": "Median valuation of the ten biggest tech IPOs of each decade, before listing, at IPO, and three years after. The 2020s cohort lists high and gives it back — and most AI companies have not listed at all."
+      },
+      {
+        "n": "04",
+        "title": "Netscape's arc",
+        "caption": "Netscape revenue and net income after the browser breakthrough, inflation-adjusted. Revenue grew every year, losses grew faster, and it was acquired four years after defining the category."
+      },
+      {
+        "n": "05",
+        "title": "OpenAI's arc",
+        "caption": "OpenAI revenue and net loss as reported, inflation-adjusted. Same shape as Netscape, three orders of magnitude larger, and the losses widen as revenue climbs."
+      },
+      {
+        "n": "06",
+        "title": "Selling the shovels",
+        "caption": "NVIDIA revenue through the crypto and AI booms. The company that sells the picks has out-earned everyone digging, exactly as Cisco and Sun did in the 1990s."
+      },
+      {
+        "n": "07",
+        "title": "The last shovel seller",
+        "caption": "Cisco and Sun Microsystems revenue through the dot-com boom and bust, inflation-adjusted. Both peaked in 2001 and neither recovered its position."
+      },
+      {
+        "n": "08",
+        "title": "Overbuilt",
+        "caption": "Exodus Communications, the largest dot-com web hosting provider. Revenue rose every single year until the customers who were paying for the capacity stopped existing."
+      },
+      {
+        "n": "09",
+        "title": "The cloud arms race",
+        "caption": "Revenue of the cloud platforms every AI company depends on. The infrastructure layer is growing faster than the applications running on it — the same inversion that preceded 2001."
+      },
+      {
+        "n": "10",
+        "title": "A drop in the bucket",
+        "caption": "Trailing twelve-month revenue, operating income, and AI capital expenditure at the five companies funding the boom. The spending is enormous in absolute terms and comfortably affordable for them — which is precisely why it can continue past the point of return."
+      }
+    ],
+    "source": "Figures from company 10-K filings and investor reports, IPO prospectuses, PitchBook and Crunchbase funding data, and contemporaneous reporting from the 1994–2002 period, all inflation-adjusted where noted",
+    "hasArticle": true
+  },
+  {
+    "slug": "pizza",
+    "title": "How Pizzerias Really Make Money",
+    "category": "food",
+    "minutes": 50,
+    "youtubeId": "knDVq5wSAUk",
+    "original": true,
+    "latest": true,
+    "views": "534K",
+    "published": "2025-12-28T17:01:13Z",
+    "kicker": "Why pizza is the best restaurant business",
+    "thesis": [
+      "Almost every restaurant category punishes the independent. Pizza does the opposite. Food costs are the lowest in the industry, the ingredients are shelf-stable and barely inflate, the learning curve is shallow enough for a novice, and the craft is deep enough that a good operator can still be visibly better than a chain.",
+      "That combination produces something unusual: a category where the independents out-earn the corporations on margin. The four New York and Los Angeles shops in this episode run between 10% and 35% operating margin. The average Domino's store runs 11%.",
+      "It also barely kills anyone. Independent pizzerias fail at under 9% in both New York and California, which means nine in ten change hands rather than close. The ceiling is set by the operator, the floor is set by the product, and the floor is unusually high."
+    ],
+    "stats": [
+      {
+        "value": "35% vs 11%",
+        "label": "Best independent margin vs Domino's"
+      },
+      {
+        "value": "8.1%",
+        "label": "Independent pizzeria failure rate, NYC"
+      },
+      {
+        "value": "1 in 10",
+        "label": "NYC pizzerias that are a chain"
+      }
+    ],
+    "takeaways": [
+      "Pizza is the third-largest restaurant category in America at roughly 75,000 stores, and the only large one where independents dominate: 70% of Mexican and 53% of pizza stores are independent, against 14% of burger and 6% of Chinese.",
+      "In New York the imbalance is extreme — national chains account for fewer than one in ten pizzerias, and Manhattan alone holds 669 independents against 39 chain locations.",
+      "Independent operators beat the chains on margin, not despite their size but because of it: Little Dynamite in Los Angeles runs 35%, Motorino 24%, Pop's 18%, and Abbott's 10% — against 11% at the average Domino's store and 1% at the average Pizza Hut.",
+      "The chains trade margin for volume deliberately. Domino's is among the cheapest franchises to open at roughly $450,000 excluding real estate, and its median franchised store now grosses $1.28 million — but the franchisee keeps 11% and makes real money only by opening more stores.",
+      "Domino's does not make its money from pizza. Of $4.8 billion in annual revenue, the largest single line is selling dough, cheese and supplies to its own franchisees — $2.85 billion of ingredients against $319 million from U.S. franchise royalties.",
+      "The second location is where the economics change. Pizza is the rare format where dough production centralises cleanly, so cost per store falls and margin rises with scale — which is why 24% of Manhattan independents and 28.3% in the Bronx already run more than one shop.",
+      "Failure is remarkably rare. Independent pizzerias close at 8.1% in New York City and 8.5% across California, meaning more than nine in ten trade hands rather than shut down — and in Manhattan the rate ranges from 3.5% on the Upper West Side to 14.7% in the Financial District.",
+      "The chains never really die either. Pizza Hut has lost nearly a thousand American locations since 2012 and its median franchise store still grosses $0.97 million, while Sbarro, Round Table and Mountain Mike's all average around a million dollars a store — every concept has a ceiling, but the floor is unusually high."
+    ],
+    "figures": [
+      {
+        "n": "01",
+        "title": "Who owns the category",
+        "caption": "Share of stores that are independent rather than corporate chain, by restaurant category. Pizza and Mexican are the only large categories independents still control."
+      },
+      {
+        "n": "02",
+        "title": "The independents win on margin",
+        "caption": "Annual operating margin of the four independent pizzerias in this episode against the chains. The smallest operator in the set is the most profitable one."
+      },
+      {
+        "n": "03",
+        "title": "Revenue per store",
+        "caption": "Average annual sales. A single independent shop matches a chain outlet, and a small independent system clears them entirely."
+      },
+      {
+        "n": "04",
+        "title": "Domino's sells ingredients, not pizza",
+        "caption": "Annual revenue by segment. The largest line by far is selling dough, cheese and supplies to its own franchisees — the franchise royalties are a rounding error beside it."
+      },
+      {
+        "n": "05",
+        "title": "Cheap to open",
+        "caption": "Average cost to open a store, excluding real estate. Domino's is the cheapest entry in the category, which is why franchisees buy more of them rather than chase margin."
+      },
+      {
+        "n": "06",
+        "title": "Scale without collapse",
+        "caption": "Median annual sales at a franchised Domino's store as the network grew from 4,838 to 6,647 stores. Adding stores has not cannibalised the ones already open."
+      },
+      {
+        "n": "07",
+        "title": "New York belongs to independents",
+        "caption": "Pizzerias by borough and ownership. Chains are a rounding error in every borough — 39 corporate locations against 669 independents in Manhattan alone."
+      },
+      {
+        "n": "08",
+        "title": "Almost nobody fails",
+        "caption": "Share of independent pizzerias permanently closed, by borough. More than nine in ten change hands rather than shut down."
+      },
+      {
+        "n": "09",
+        "title": "Where the rent bites",
+        "caption": "Independent pizzeria closure rate by Manhattan neighbourhood. The spread from the Upper West Side to the Financial District is more than four to one."
+      },
+      {
+        "n": "10",
+        "title": "Everyone opens a second shop",
+        "caption": "Share of independent pizzerias running more than one location. Once dough production centralises, cost per store falls — so a quarter of operators expand."
+      }
+    ],
+    "source": "",
+    "hasArticle": true
+  },
+  {
+    "slug": "pokemon-cards",
+    "title": "Why Adults Spend Billions on Pokémon Cards",
+    "category": "media",
+    "minutes": 52,
+    "youtubeId": "DU4tPoV7HMk",
+    "original": true,
+    "latest": true,
+    "views": "427K",
+    "published": "2025-11-23T17:00:21Z",
+    "kicker": "Why Pokemon cards are worth so much money",
+    "thesis": [
+      "A Pokemon card's price is not set by the picture on it. It is set by three numbers that almost nobody outside the hobby knows: how likely you were to pull it from a pack, how likely it is to survive in perfect condition, and how many were printed in the first place.",
+      "Those numbers move in opposite directions across eras. Modern sets are printed in billions and grade perfectly at high rates, so a chase card from 2023 is worth hundreds. A 1999 card had a 0.6% chance of grading gem mint and no one was protecting them, so the same character is worth tens of thousands.",
+      "The market that has grown on top of this is unusually functional. Vendors publish their numbers, veterans teach newcomers, and information circulates openly — the opposite of sneakers or NFTs. That transparency is the actual product, and it is why a good operator clears a 54% margin on a business anyone could enter."
+    ],
+    "stats": [
+      {
+        "value": "$420,000",
+        "label": "Most expensive English card sold"
+      },
+      {
+        "value": "0.6% vs 17.8%",
+        "label": "Gem mint rate, 1999 vs 2007 Charizard"
+      },
+      {
+        "value": "54%",
+        "label": "Operating margin of a full-time vendor"
+      }
+    ],
+    "takeaways": [
+      "Condition is most of the price. A 1999 Charizard grades PSA 10 at $13,803 and PSA 9 at $2,027 — the same card, one grade apart, worth 6.8 times less. A Pikachu #104 splits $18,237 against $8,437.",
+      "The reason is survivorship. Only 0.6% of that Charizard grades gem mint, against 17.8% for the 2007 version — so the multiple between a PSA 10 and a PSA 9 runs 9.9 times for 1999 cards and 3.2 times for 2003.",
+      "Print volume did the rest. The vintage era produced under 2 billion cards a year; 2024 alone printed 11.9 billion — which is why the most valuable modern chase card tops out near $2,902 while a 1999 equivalent clears $30,000.",
+      "The most expensive English card ever sold is a 1999 first-edition PSA 10 at $420,000, one of only 124 in existence. The overall record is a 1998 Japanese trophy card at $5,275,000 — the only one ever graded.",
+      "Japanese cards grade far better and are worth far less, which is the market's clearest arbitrage: a Charizard #108 grades gem mint 8% of the time in English and 92% in Japanese, and sells for $5,065 against $840.",
+      "That gap is deliberate. Japanese sets run more sets with fewer cards each — 25 sets averaging 88 cards in 2023 against 15 sets averaging 372 in English — so pull rates are roughly three times better and scarcity has to be manufactured through limited promos instead.",
+      "The exception proves it: Japanese-exclusive tournament and contest prizes, printed in runs of 1 to 275, sell for $79,300 to $175,000 — and Japanese promo cards that catch on in America have multiplied several times over in a single year.",
+      "The people running this make real money. A full-time vendor grosses $191,000 a year — $126,000 from card sales, $66,000 from content — at a 54% operating margin, against 20% for graders, 24% for sneaker resellers, and 8% for firearms dealers."
+    ],
+    "figures": [
+      {
+        "n": "01",
+        "title": "One grade apart",
+        "caption": "Market value of the same card at PSA 10 against PSA 9. Condition, not rarity, is the single largest multiplier in the hobby."
+      },
+      {
+        "n": "02",
+        "title": "Why old cards survive badly",
+        "caption": "Probability that a given card grades perfectly. The 1999 Charizard gems at 0.6%; the 2007 version at 17.8% — nobody was protecting the first ones."
+      },
+      {
+        "n": "03",
+        "title": "The gem rate sets the multiple",
+        "caption": "How much more a PSA 10 is worth than a PSA 9, by series. The harder a set is to grade perfectly, the wider the gap."
+      },
+      {
+        "n": "04",
+        "title": "Print volume exploded",
+        "caption": "Reconstructed annual card print volume. The vintage era produced under two billion cards a year; 2024 alone printed 11.9 billion."
+      },
+      {
+        "n": "05",
+        "title": "Older is better",
+        "caption": "Highest-valued singles from each era in mint condition. A vintage card clears $30,000; the best modern chase card is under $6,000."
+      },
+      {
+        "n": "06",
+        "title": "The most expensive cards ever",
+        "caption": "Highest recorded sales in English. The record holder is a 1999 first edition, one of 124 graded perfect."
+      },
+      {
+        "n": "07",
+        "title": "Japanese cards grade better",
+        "caption": "Probability of a PSA 10 grade for the same card in each language. Japanese production quality is materially higher — sometimes by a factor of ten."
+      },
+      {
+        "n": "08",
+        "title": "And are worth far less",
+        "caption": "Maximum value of the same card at PSA 10 in each language. Easier to grade, easier to find, and priced accordingly."
+      },
+      {
+        "n": "09",
+        "title": "Scarcity by design",
+        "caption": "Sets per series and cards per set, by language. Japan prints more sets with far fewer cards each, so pull rates run roughly three times better."
+      },
+      {
+        "n": "10",
+        "title": "What a vendor actually makes",
+        "caption": "Operating margin of a full-time card vendor against other secondary-market businesses. Transparency and community are the product, and they price well."
+      }
+    ],
+    "source": "",
+    "hasArticle": true
+  },
+  {
+    "slug": "the-hidden-economics-of-american-gun-stores",
+    "title": "The Hidden Economics of American Gun Stores",
+    "category": "retail",
+    "minutes": 56,
+    "youtubeId": "AcX3U4QALk8",
+    "original": true,
+    "latest": false,
+    "views": "270K",
+    "published": "2025-10-12T15:45:02Z"
+  },
+  {
+    "slug": "the-doom-loop-of-american-public-transit",
+    "title": "The Doom Loop of American Public Transit",
+    "category": "travel",
+    "minutes": 67,
+    "youtubeId": "eQ3LSNXwZ2Y",
+    "original": false,
+    "latest": false,
+    "views": "221K",
+    "published": "2025-09-07T17:10:00Z"
+  },
+  {
+    "slug": "insta360",
+    "title": "Why Everyone Stopped Buying GoPro",
+    "category": "tech",
+    "minutes": 47,
+    "youtubeId": "vJi0SzEws9s",
+    "original": true,
+    "latest": false,
+    "views": "117K",
+    "published": "2025-08-31T17:15:08Z",
+    "kicker": "Why Insta360 beat GoPro at its own game",
+    "thesis": [
+      "Consumer electronics is a trap. Gross margins run half those of software, moats are fragile, and every product must be reinvented on a cycle or the company dies. That is why the money and talent went to software for twenty years — and why the survivors in hardware are the ones who found a way out of the loop.",
+      "There are only two exits. Nintendo runs the innovation loop successfully, reinventing the console every generation and accepting the collapse in between. Canon and Nikon took the other route, diversifying into industrial, medical and semiconductor equipment until cameras became a minority of revenue. GoPro attempted neither and shipped an annual refresh for thirteen years.",
+      "Insta360 did something else again: it created a category nobody had asked for, took 82% of it, and used that base to attack the markets its competitors already held. It now sells more cameras than GoPro, earns $65 of operating profit on each one where GoPro loses $56, and does 48% of its business direct."
+    ],
+    "stats": [
+      {
+        "value": "82% vs 7%",
+        "label": "360 camera market share, Insta360 vs GoPro"
+      },
+      {
+        "value": "$65 vs −$56",
+        "label": "Operating profit per camera sold"
+      },
+      {
+        "value": "18.9% vs −17%",
+        "label": "Operating margin, Insta360 vs GoPro"
+      }
+    ],
+    "takeaways": [
+      "Hardware is a structurally worse business than software, and everyone knows it: gross margins run 21% to 36% at Sony, Panasonic, Samsung and LG, against 73% to 89% at Meta, Adobe and Airbnb — which is why nine of the ten most valuable private tech companies are software.",
+      "GoPro invented the action camera and then ran the same play thirteen times. Revenue peaked at $1.6 billion in 2015 and has fallen every year since to $801 million, with losses of $419 million in 2016 and $432 million in 2024.",
+      "The alternative was diversification. Canon cut cameras from $9.4 billion to $6.7 billion of revenue while building printing, industrial and medical into the majority of the business; Nikon did the same with semiconductor and healthcare equipment as cameras fell from $4.3 billion to $2.0 billion.",
+      "Kodak shows the cost of doing neither: $16 billion of revenue in 1996, $2.7 billion by the time it entered bankruptcy in 2012, and $1.2 billion today.",
+      "Insta360 entered a category the incumbents had already tried and abandoned — GoPro, Samsung, Nikon, LG, Xiaomi and Ricoh all shipped 360 cameras in 2017 — and took the market outright, going from 40% share in 2021 to 82% by 2024 while GoPro fell to 7%.",
+      "That base funded the counterattack. Revenue went from $14 million in 2017 to $772 million in 2024, and the company now ships 2.23 million cameras a year against GoPro's 2.43 million — from a standing start eight years ago.",
+      "The economics are not close. Insta360 earns $65.48 of operating profit per camera sold; GoPro loses $55.55. On margin it is 18.9% against −17%, with Canon at 14.5% and Nikon at 5.5%.",
+      "Selling direct is most of the difference. Insta360 does 48% of sales online and direct against 26% at GoPro — closer to Apple's 38% than to a traditional camera company, and the flagship X-Series alone is 52% of revenue, the same concentration the iPhone has at Apple."
+    ],
+    "figures": [
+      {
+        "n": "01",
+        "title": "Why nobody builds hardware",
+        "caption": "Gross margins of consumer electronics companies against consumer software. The hardware business earns roughly half as much on every dollar of revenue."
+      },
+      {
+        "n": "02",
+        "title": "The innovation loop, run properly",
+        "caption": "Nintendo revenue across console generations. Each peak is a reinvention and each trough is the price of it — the loop works, but only if you keep completing it."
+      },
+      {
+        "n": "03",
+        "title": "The loop that failed",
+        "caption": "GoPro revenue with an annual release cycle. Thirteen consecutive refreshes of the same product, and a peak that was passed a decade ago."
+      },
+      {
+        "n": "04",
+        "title": "Diversify or die",
+        "caption": "Canon revenue by segment. The camera business shrank by a third while printing, industrial and medical grew into the majority of the company."
+      },
+      {
+        "n": "05",
+        "title": "Or become Kodak",
+        "caption": "Kodak revenue before and after smartphone disruption. Sixteen billion dollars to bankruptcy in as many years, having neither reinvented nor diversified."
+      },
+      {
+        "n": "06",
+        "title": "The category everyone abandoned",
+        "caption": "The 360 camera market in 2017 — every major manufacturer shipped one. Insta360 was the cheapest entry and the only one still there."
+      },
+      {
+        "n": "07",
+        "title": "Taking the whole market",
+        "caption": "Market share of 360 cameras by vendor. Insta360 went from 40% to 82% while GoPro and Ricoh collapsed to single digits."
+      },
+      {
+        "n": "08",
+        "title": "From nothing to $772 million",
+        "caption": "Insta360 revenue and operating income. Eight years from launch to outselling the company that invented the category it attacked."
+      },
+      {
+        "n": "09",
+        "title": "Profit per camera",
+        "caption": "Operating profit on each camera sold. Insta360 makes $65 where GoPro loses $56 — the entire argument in one comparison."
+      },
+      {
+        "n": "10",
+        "title": "Selling direct",
+        "caption": "Share of sales made online and direct. Insta360 keeps nearly half the transaction, closer to Apple than to any camera company."
+      }
+    ],
+    "source": "Figures from Insta360, GoPro, Canon, Nikon, Sony and Kodak annual reports and filings, IDC and Frost & Sullivan market share data, and published unit shipment estimates",
+    "hasArticle": true
+  },
+  {
+    "slug": "why-texas-bbq-joints-rarely-survive",
+    "title": "Why Texas BBQ Joints Rarely Survive",
+    "category": "food",
+    "minutes": 46,
+    "youtubeId": "Gi1GDBEp1yA",
+    "original": true,
+    "latest": false,
+    "views": "673K",
+    "published": "2025-08-17T16:00:22Z"
+  },
+  {
+    "slug": "the-crumbling-business-of-marijuana",
+    "title": "The Crumbling Business of Marijuana",
+    "category": "retail",
+    "minutes": 54,
+    "youtubeId": "niQ7mk13xew",
+    "original": true,
+    "latest": false,
+    "views": "1.5M",
+    "published": "2025-07-13T15:50:00Z"
+  },
+  {
+    "slug": "inside-the-cutthroat-business-of-eating",
+    "title": "Inside the Cutthroat Business of Eating",
+    "category": "services",
+    "minutes": 39,
+    "youtubeId": "mOEPb8pvsiA",
+    "original": true,
+    "latest": false,
+    "views": "89K",
+    "published": "2025-06-22T15:45:03Z"
+  },
+  {
+    "slug": "why-smashburgers-are-everywhere",
+    "title": "Why Smashburgers Are Everywhere",
+    "category": "food",
+    "minutes": 36,
+    "youtubeId": "Ixv2NTMVidU",
+    "original": true,
+    "latest": false,
+    "views": "608K",
+    "published": "2025-05-31T16:00:22Z"
+  },
+  {
+    "slug": "why-buzzfeed-vice-went-extinct",
+    "title": "Why BuzzFeed & VICE Went Extinct",
+    "category": "media",
+    "minutes": 32,
+    "youtubeId": "OC5Q8RV744g",
+    "original": false,
+    "latest": false,
+    "views": "512K",
+    "published": "2025-04-27T17:00:21Z"
+  },
+  {
+    "slug": "why-ukraine-s-minerals-are-worthless",
+    "title": "Why Ukraine's Minerals Are Worthless",
+    "category": "finance",
+    "minutes": 33,
+    "youtubeId": "NbvPSqAXC1k",
+    "original": false,
+    "latest": false,
+    "views": "126K",
+    "published": "2025-03-22T18:15:01Z"
+  },
+  {
+    "slug": "how-uniqlo-makes-more-money-than-gucci",
+    "title": "How UNIQLO Makes More Money Than Gucci",
+    "category": "retail",
+    "minutes": 28,
+    "youtubeId": "inD5kV2-kxo",
+    "original": false,
+    "latest": false,
+    "views": "162K",
+    "published": "2025-02-28T20:00:27Z"
+  },
+  {
+    "slug": "why-self-checkout-failed-to-replace-cashiers",
+    "title": "Why Self-Checkout Failed to Replace Cashiers",
+    "category": "retail",
+    "minutes": 22,
+    "youtubeId": "oPeX6FO2zls",
+    "original": false,
+    "latest": false,
+    "views": "710K",
+    "published": "2025-01-31T20:00:36Z"
+  },
+  {
+    "slug": "the-secret-world-of-nightcrawlers",
+    "title": "The Secret World of Nightcrawlers",
+    "category": "media",
+    "minutes": 33,
+    "youtubeId": "S_9UHOZVO1k",
+    "original": true,
+    "latest": false,
+    "views": "233K",
+    "published": "2024-12-29T19:30:02Z"
+  },
+  {
+    "slug": "why-americans-are-hooked-on-credit-cards",
+    "title": "Why Americans are Hooked on Credit Cards",
+    "category": "finance",
+    "minutes": 27,
+    "youtubeId": "B3SdrlJ1BMU",
+    "original": false,
+    "latest": false,
+    "views": "420K",
+    "published": "2024-12-21T20:19:17Z"
+  },
+  {
+    "slug": "the-volatile-business-of-luxury-cars",
+    "title": "The Volatile Business of Luxury Cars",
+    "category": "travel",
+    "minutes": 20,
+    "youtubeId": "-3um4L9e_ng",
+    "original": false,
+    "latest": false,
+    "views": "214K",
+    "published": "2024-12-15T20:00:01Z"
+  },
+  {
+    "slug": "why-crumbl-cookies-can-t-survive",
+    "title": "Why Crumbl Cookies Can't Survive",
+    "category": "food",
+    "minutes": 30,
+    "youtubeId": "Ha2oNXDZuSg",
+    "original": false,
+    "latest": false,
+    "views": "2.3M",
+    "published": "2024-11-30T20:23:07Z"
+  },
+  {
+    "slug": "the-future-of-arcades-is-weirder-than-you-think",
+    "title": "The Future of Arcades Is Weirder Than You Think",
+    "category": "media",
+    "minutes": 46,
+    "youtubeId": "LFaxqJJLOZc",
+    "original": true,
+    "latest": false,
+    "views": "403K",
+    "published": "2024-11-17T16:45:02Z"
+  },
+  {
+    "slug": "how-barbers-really-make-money",
+    "title": "How Barbers Really Make Money",
+    "category": "services",
+    "minutes": 36,
+    "youtubeId": "BZf5GHsADtY",
+    "original": true,
+    "latest": false,
+    "views": "813K",
+    "published": "2024-11-10T16:30:04Z"
+  },
+  {
+    "slug": "why-tech-failed-to-disrupt-walking",
+    "title": "Why Tech Failed to Disrupt Walking",
+    "category": "travel",
+    "minutes": 19,
+    "youtubeId": "91Oyd7zK1bk",
+    "original": false,
+    "latest": false,
+    "views": "464K",
+    "published": "2024-11-03T16:45:00Z"
+  },
+  {
+    "slug": "why-ice-cream-is-tough-business",
+    "title": "Why Ice Cream is Tough Business",
+    "category": "food",
+    "minutes": 30,
+    "youtubeId": "oZuz9AHe9JA",
+    "original": false,
+    "latest": false,
+    "views": "826K",
+    "published": "2024-10-27T15:45:03Z"
+  },
+  {
+    "slug": "the-business-that-only-works-6-weekends-a-year",
+    "title": "The Business That Only Works 6 Weekends a Year",
+    "category": "media",
+    "minutes": 39,
+    "youtubeId": "7tljAmEe1YQ",
+    "original": true,
+    "latest": false,
+    "views": "156K",
+    "published": "2024-10-20T15:30:02Z"
+  },
+  {
+    "slug": "why-big-pharma-wants-the-whole-world-on-ozempic",
+    "title": "Why Big Pharma Wants the Whole World on Ozempic",
+    "category": "services",
+    "minutes": 29,
+    "youtubeId": "7sUoZVke_30",
+    "original": false,
+    "latest": false,
+    "views": "176K",
+    "published": "2024-10-06T15:45:00Z"
+  },
+  {
+    "slug": "how-boba-shops-really-make-money",
+    "title": "How Boba Shops Really Make Money",
+    "category": "food",
+    "minutes": 45,
+    "youtubeId": "XgsrxADVo7M",
+    "original": true,
+    "latest": false,
+    "views": "1.7M",
+    "published": "2024-09-22T15:45:02Z"
+  },
+  {
+    "slug": "the-crooked-economics-of-esports",
+    "title": "The Crooked Economics of Esports",
+    "category": "media",
+    "minutes": 41,
+    "youtubeId": "Ti5eciur59M",
+    "original": false,
+    "latest": false,
+    "views": "565K",
+    "published": "2024-09-01T15:45:01Z"
+  },
+  {
+    "slug": "the-shrinking-business-of-sneakers",
+    "title": "The Shrinking Business of Sneakers",
+    "category": "retail",
+    "minutes": 42,
+    "youtubeId": "DejLNt-YtD8",
+    "original": true,
+    "latest": false,
+    "views": "969K",
+    "published": "2024-08-18T15:45:02Z"
+  },
+  {
+    "slug": "the-rigged-economics-of-airlines",
+    "title": "The Rigged Economics of Airlines",
+    "category": "travel",
+    "minutes": 27,
+    "youtubeId": "rslcr774JXM",
+    "original": false,
+    "latest": false,
+    "views": "2M",
+    "published": "2024-07-28T15:45:05Z"
+  },
+  {
+    "slug": "the-territorial-business-of-tacos",
+    "title": "The Territorial Business of Tacos",
+    "category": "food",
+    "minutes": 33,
+    "youtubeId": "TpW6PCH8T3M",
+    "original": false,
+    "latest": false,
+    "views": "1.5M",
+    "published": "2024-07-21T15:15:01Z"
+  },
+  {
+    "slug": "why-ai-is-tech-s-latest-hoax",
+    "title": "Why AI Is Tech's Latest Hoax",
+    "category": "tech",
+    "minutes": 38,
+    "youtubeId": "pOuBCk8XMC8",
+    "original": false,
+    "latest": false,
+    "views": "967K",
+    "published": "2024-05-26T15:44:41Z"
+  },
+  {
+    "slug": "the-evolving-business-of-donuts",
+    "title": "The Evolving Business of Donuts",
+    "category": "food",
+    "minutes": 33,
+    "youtubeId": "0yz565Xc25Y",
+    "original": false,
+    "latest": false,
+    "views": "929K",
+    "published": "2024-05-12T15:30:00Z"
+  },
+  {
+    "slug": "the-secret-business-of-nightclubs",
+    "title": "The Secret Business of Nightclubs",
+    "category": "media",
+    "minutes": 32,
+    "youtubeId": "Qr1Ddn3INFE",
+    "original": true,
+    "latest": false,
+    "views": "1.9M",
+    "published": "2024-04-06T15:00:19Z"
+  },
+  {
+    "slug": "the-wild-economics-of-online-gambling",
+    "title": "The Wild Economics of Online Gambling",
+    "category": "media",
+    "minutes": 42,
+    "youtubeId": "sZ-NU1vK0wM",
+    "original": false,
+    "latest": false,
+    "views": "841K",
+    "published": "2024-02-28T16:31:32Z"
+  },
+  {
+    "slug": "why-taco-bell-got-so-expensive",
+    "title": "Why Taco Bell Got So Expensive",
+    "category": "food",
+    "minutes": 39,
+    "youtubeId": "WKh85_81US0",
+    "original": false,
+    "latest": false,
+    "views": "755K",
+    "published": "2024-02-10T16:15:21Z"
+  },
+  {
+    "slug": "the-rise-fall-of-lionsgate-movies",
+    "title": "The Rise & Fall of Lionsgate Movies",
+    "category": "media",
+    "minutes": 39,
+    "youtubeId": "tgPeZfnfB5s",
+    "original": false,
+    "latest": false,
+    "views": "294K",
+    "published": "2024-01-14T16:00:36Z"
+  },
+  {
+    "slug": "what-moncler-canada-goose-are-really-chasing",
+    "title": "What Moncler & Canada Goose Are Really Chasing",
+    "category": "retail",
+    "minutes": 32,
+    "youtubeId": "W6ISxVLUbBY",
+    "original": false,
+    "latest": false,
+    "views": "231K",
+    "published": "2023-12-29T21:23:35Z"
+  },
+  {
+    "slug": "the-absurd-economics-of-wish-aliexpress-and-temu",
+    "title": "The Absurd Economics of Wish, AliExpress, and Temu",
+    "category": "tech",
+    "minutes": 37,
+    "youtubeId": "rB26ZCr7vqI",
+    "original": false,
+    "latest": false,
+    "views": "784K",
+    "published": "2023-12-24T15:15:03Z"
+  },
+  {
+    "slug": "how-papa-johns-lost-the-pizza-wars",
+    "title": "How Papa Johns Lost the Pizza Wars",
+    "category": "food",
+    "minutes": 43,
+    "youtubeId": "6eAcykBJsUM",
+    "original": false,
+    "latest": false,
+    "views": "257K",
+    "published": "2023-11-19T15:00:02Z"
+  },
+  {
+    "slug": "the-extinction-of-gopro",
+    "title": "The Extinction of GoPro",
+    "category": "tech",
+    "minutes": 41,
+    "youtubeId": "frrhSJF__Mc",
+    "original": false,
+    "latest": false,
+    "views": "624K",
+    "published": "2023-11-05T15:35:53Z"
+  },
+  {
+    "slug": "fried-chicken-wars-the-curse-of-popeyes",
+    "title": "Fried Chicken Wars: The Curse of Popeyes",
+    "category": "food",
+    "minutes": 37,
+    "youtubeId": "EcJWkmeO19o",
+    "original": false,
+    "latest": false,
+    "views": "929K",
+    "published": "2023-10-08T14:30:04Z"
+  },
+  {
+    "slug": "why-roller-coasters-are-bad-business",
+    "title": "Why Roller Coasters Are Bad Business",
+    "category": "media",
+    "minutes": 37,
+    "youtubeId": "LvhX7Y8tNzQ",
+    "original": false,
+    "latest": false,
+    "views": "441K",
+    "published": "2023-09-03T14:00:17Z"
+  },
+  {
+    "slug": "the-rise-fall-of-under-armour",
+    "title": "The Rise & Fall of Under Armour",
+    "category": "retail",
+    "minutes": 39,
+    "youtubeId": "HeWdxezd_CU",
+    "original": false,
+    "latest": false,
+    "views": "1.1M",
+    "published": "2023-08-20T14:30:05Z"
+  },
+  {
+    "slug": "the-invincible-business-of-diners",
+    "title": "The Invincible Business of Diners",
+    "category": "food",
+    "minutes": 25,
+    "youtubeId": "3mLEZaqUdE0",
+    "original": true,
+    "latest": false,
+    "views": "1.3M",
+    "published": "2023-08-13T14:45:00Z"
+  },
+  {
+    "slug": "western-union-banking-finance-for-the-poor",
+    "title": "Western Union: Banking & Finance for the Poor",
+    "category": "finance",
+    "minutes": 26,
+    "youtubeId": "29nSycLw_5A",
+    "original": false,
+    "latest": false,
+    "views": "690K",
+    "published": "2023-07-09T14:45:00Z"
+  },
+  {
+    "slug": "how-axon-became-wall-street-s-hottest-stock",
+    "title": "How Axon Became Wall Street's Hottest Stock",
+    "category": "tech",
+    "minutes": 32,
+    "youtubeId": "Jf-mU-hdHyE",
+    "original": false,
+    "latest": false,
+    "views": "149K",
+    "published": "2023-06-26T14:45:00Z"
+  },
+  {
+    "slug": "how-cruises-make-more-profits-than-airlines",
+    "title": "How Cruises Make More Profits Than Airlines",
+    "category": "travel",
+    "minutes": 29,
+    "youtubeId": "QqQtV7wHSV0",
+    "original": false,
+    "latest": false,
+    "views": "1.3M",
+    "published": "2023-06-11T14:00:14Z"
+  },
+  {
+    "slug": "why-starbucks-must-crush-unions-to-survive",
+    "title": "Why Starbucks Must Crush Unions to Survive",
+    "category": "food",
+    "minutes": 29,
+    "youtubeId": "__OegYfrSoI",
+    "original": false,
+    "latest": false,
+    "views": "585K",
+    "published": "2023-05-14T14:00:31Z"
+  },
+  {
+    "slug": "how-gamestop-fell-apart",
+    "title": "How GameStop Fell Apart",
+    "category": "retail",
+    "minutes": 29,
+    "youtubeId": "qRIyaQLiJl4",
+    "original": false,
+    "latest": false,
+    "views": "734K",
+    "published": "2023-05-03T13:19:28Z"
+  },
+  {
+    "slug": "the-bait-switch-of-home-security",
+    "title": "The Bait & Switch of Home Security",
+    "category": "services",
+    "minutes": 26,
+    "youtubeId": "0DiLan7Knw4",
+    "original": false,
+    "latest": false,
+    "views": "593K",
+    "published": "2023-04-23T13:00:00Z"
+  },
+  {
+    "slug": "the-resurrection-of-abercrombie",
+    "title": "The Resurrection of Abercrombie",
+    "category": "retail",
+    "minutes": 33,
+    "youtubeId": "M61u2ogAA1Y",
+    "original": false,
+    "latest": false,
+    "views": "141K",
+    "published": "2023-04-19T12:00:24Z"
+  },
+  {
+    "slug": "how-burger-king-lost-to-wendy-s",
+    "title": "How Burger King Lost to Wendy’s",
+    "category": "food",
+    "minutes": 49,
+    "youtubeId": "7Q8FkLRT6Eo",
+    "original": false,
+    "latest": false,
+    "views": "428K",
+    "published": "2023-03-01T12:00:06Z"
+  },
+  {
+    "slug": "the-timeless-business-of-steakhouses",
+    "title": "The Timeless Business of Steakhouses",
+    "category": "food",
+    "minutes": 24,
+    "youtubeId": "Bb3Ndqf3qHk",
+    "original": false,
+    "latest": false,
+    "views": "3.5M",
+    "published": "2023-02-09T13:00:06Z"
+  },
+  {
+    "slug": "why-uber-fails-to-disrupt",
+    "title": "Why Uber Fails to Disrupt",
+    "category": "travel",
+    "minutes": 37,
+    "youtubeId": "ajHg97qx4r0",
+    "original": false,
+    "latest": false,
+    "views": "491K",
+    "published": "2023-01-25T12:55:15Z"
+  },
+  {
+    "slug": "how-self-storage-thrives-off-the-american-dream",
+    "title": "How Self Storage Thrives Off The American Dream",
+    "category": "services",
+    "minutes": 33,
+    "youtubeId": "2nXce8d0uN8",
+    "original": false,
+    "latest": false,
+    "views": "1.2M",
+    "published": "2023-01-09T23:24:35Z"
+  },
+  {
+    "slug": "why-football-is-bad-business",
+    "title": "Why Football Is Bad Business",
+    "category": "media",
+    "minutes": 31,
+    "youtubeId": "s7N-xXGgdE4",
+    "original": false,
+    "latest": false,
+    "views": "691K",
+    "published": "2022-12-17T12:00:35Z"
+  },
+  {
+    "slug": "a-tale-of-greed-how-4-ceos-and-5b-failed-twitter",
+    "title": "A Tale of Greed: How 4 CEOs and $5B Failed Twitter",
+    "category": "tech",
+    "minutes": 60,
+    "youtubeId": "DudWfJXHN9g",
+    "original": false,
+    "latest": false,
+    "views": "413K",
+    "published": "2022-11-22T14:10:38Z"
+  },
+  {
+    "slug": "fried-chicken-wars-the-fall-of-kfc-in-america",
+    "title": "Fried Chicken Wars: The Fall of KFC in America",
+    "category": "food",
+    "minutes": 29,
+    "youtubeId": "VVNSn7oYnOU",
+    "original": false,
+    "latest": false,
+    "views": "3.5M",
+    "published": "2022-10-10T13:00:09Z"
+  },
+  {
+    "slug": "buy-now-pay-later-echoes-of-the-2008-recession",
+    "title": "Buy Now, Pay Later: Echoes of the 2008 Recession",
+    "category": "finance",
+    "minutes": 39,
+    "youtubeId": "R1JaMRpcDrQ",
+    "original": false,
+    "latest": false,
+    "views": "1.1M",
+    "published": "2022-09-19T14:21:34Z"
+  },
+  {
+    "slug": "the-dreadful-business-of-balding-hair-loss",
+    "title": "The Dreadful Business of Balding & Hair Loss",
+    "category": "services",
+    "minutes": 26,
+    "youtubeId": "Q65BI_5lul4",
+    "original": false,
+    "latest": false,
+    "views": "812K",
+    "published": "2022-08-28T13:00:21Z"
+  },
+  {
+    "slug": "real-estate-tech-a-crumbling-house-of-cards",
+    "title": "Real Estate Tech: A Crumbling House of Cards",
+    "category": "tech",
+    "minutes": 31,
+    "youtubeId": "nXcz6CHDtwo",
+    "original": false,
+    "latest": false,
+    "views": "931K",
+    "published": "2022-08-01T15:15:03Z"
+  },
+  {
+    "slug": "doordash-the-myth-of-profitable-food-delivery",
+    "title": "DoorDash & The Myth of Profitable Food Delivery",
+    "category": "tech",
+    "minutes": 27,
+    "youtubeId": "IlZ51zeabhM",
+    "original": false,
+    "latest": false,
+    "views": "1.1M",
+    "published": "2022-07-11T18:05:44Z"
+  },
+  {
+    "slug": "how-adidas-caught-up-to-nike",
+    "title": "How Adidas Caught Up to Nike",
+    "category": "retail",
+    "minutes": 42,
+    "youtubeId": "gwypTAya1jw",
+    "original": false,
+    "latest": false,
+    "views": "628K",
+    "published": "2022-06-29T08:14:39Z"
+  },
+  {
+    "slug": "tree-to-box-the-billion-dollar-cardboard-business",
+    "title": "Tree to Box: The Billion Dollar Cardboard Business",
+    "category": "services",
+    "minutes": 24,
+    "youtubeId": "KasDwXg_afU",
+    "original": false,
+    "latest": false,
+    "views": "608K",
+    "published": "2022-06-06T10:39:37Z"
+  },
+  {
+    "slug": "unfinished-unstable-how-saas-changed-video-games",
+    "title": "Unfinished & Unstable: How SaaS Changed Video Games",
+    "category": "media",
+    "minutes": 33,
+    "youtubeId": "B71mbSBgZ3E",
+    "original": false,
+    "latest": false,
+    "views": "646K",
+    "published": "2022-05-21T11:01:43Z"
+  },
+  {
+    "slug": "la-croix-s-succession-of-coca-cola-pepsi",
+    "title": "La Croix's Succession of Coca-Cola & Pepsi",
+    "category": "food",
+    "minutes": 20,
+    "youtubeId": "Y2BkQVTfv10",
+    "original": false,
+    "latest": false,
+    "views": "582K",
+    "published": "2022-04-18T09:14:22Z"
+  },
+  {
+    "slug": "why-airbnb-fails-to-disrupt-the-hotel-industry",
+    "title": "Why Airbnb Fails to Disrupt the Hotel Industry",
+    "category": "travel",
+    "minutes": 26,
+    "youtubeId": "-IdQ0sXCbxE",
+    "original": false,
+    "latest": false,
+    "views": "3.4M",
+    "published": "2022-04-09T11:04:10Z"
+  },
+  {
+    "slug": "how-dollar-tree-conquered-low-income-america",
+    "title": "How Dollar Tree Conquered Low Income America",
+    "category": "retail",
+    "minutes": 15,
+    "youtubeId": "TlAi8R_V3Ac",
+    "original": false,
+    "latest": false,
+    "views": "1.2M",
+    "published": "2022-03-26T06:58:27Z"
+  },
+  {
+    "slug": "facebook-s-collapse-the-metaverse-crusade",
+    "title": "Facebook's Collapse & The Metaverse Crusade",
+    "category": "tech",
+    "minutes": 21,
+    "youtubeId": "b8ouRRev2Nc",
+    "original": false,
+    "latest": false,
+    "views": "992K",
+    "published": "2022-02-23T07:37:00Z"
+  },
+  {
+    "slug": "the-extraordinary-king-of-luxury-fashion",
+    "title": "The Extraordinary King of Luxury Fashion",
+    "category": "retail",
+    "minutes": 12,
+    "youtubeId": "0yNjUFEuW18",
+    "original": false,
+    "latest": false,
+    "views": "456K",
+    "published": "2022-01-18T07:17:43Z"
+  },
+  {
+    "slug": "how-mcdonalds-evolved-from-boomers-to-zoomers",
+    "title": "How McDonalds Evolved from Boomers to Zoomers",
+    "category": "food",
+    "minutes": 20,
+    "youtubeId": "tOzDk704x98",
+    "original": false,
+    "latest": false,
+    "views": "836K",
+    "published": "2021-11-29T03:24:39Z"
+  },
+  {
+    "slug": "how-casper-failed-why-dtc-startups-lose-money",
+    "title": "How Casper Failed & Why DTC Startups Lose Money",
+    "category": "tech",
+    "minutes": 15,
+    "youtubeId": "WcNbIm0fRxk",
+    "original": false,
+    "latest": false,
+    "views": "1.7M",
+    "published": "2021-04-27T06:55:07Z"
+  }
+]

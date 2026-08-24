@@ -1,0 +1,21 @@
+.vercel
+.env*
+node_modules/
+.DS_Store
+test-results/
+
+# Local App Builder metadata is not part of the public project.
+.grok/
+.project_id
+.node_modules.lock
+AGENTS.md
+
+# Local design inputs and QA evidence are not runtime imports.
+artifacts/
+attachments/
+screenshots/
+animation-plans/
+
+# Generated output is rebuilt for each deployment.
+.vercel/output/
+.tanstack/
