@@ -3,7 +3,6 @@ import { createFileRoute, useRouterState } from "@tanstack/react-router";
 import { IntroArticle } from "@/components/intro-article";
 import { AudienceBlock } from "@/components/audience-block";
 import { CatalogBlock } from "@/components/catalog-block";
-import { CityBand } from "@/components/city-band";
 import { Hero } from "@/components/hero";
 import { OriginalsBlock } from "@/components/originals-block";
 import { SiteFooter } from "@/components/site-footer";
@@ -29,7 +28,6 @@ function Home() {
       <Hero />
       <IntroArticle text={INTRO.body} />
       <CatalogBlock />
-      <CityBand />
       <OriginalsBlock />
       <AudienceBlock />
       <SponsorsBlock />

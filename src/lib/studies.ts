@@ -136,10 +136,6 @@ export const ORIGINALS_COPY = {
   body: "Documentaries with exclusive access, proprietary financials, real-world insight, and never-before-seen strategies from everyday businesses — NYC pizzerias, Ohio haunted houses, Texas barbecue, LA dispensaries. All filmed and edited by Emmy-winning former VICE, HBO, and Netflix staff.",
   pillars: [
     {
-      title: "Boots on the ground",
-      body: "Shot on site with the owners themselves — New York, Chicago, Tokyo, Shenzhen, Los Angeles, San Francisco, Dallas.",
-    },
-    {
       title: "Proprietary financials",
       body: "Verified profit & loss numbers from private operators in industries that file nothing and disclose less.",
     },
