@@ -15,22 +15,37 @@ export function TitleLoop({ studies }: { studies: Study[] }) {
   }, [studies]);
 
   useEffect(() => {
-    if (window.matchMedia("(hover: hover) and (pointer: fine)").matches) return;
+    if (window.matchMedia("(min-width: 821px) and (hover: hover) and (pointer: fine)").matches) return;
     const root = listRef.current;
     if (!root) return;
-    const links = root.querySelectorAll<HTMLElement>("a[data-slug]");
-    const io = new IntersectionObserver(
-      (entries) => {
-        const hit = entries
-          .filter((e) => e.isIntersecting)
-          .sort((a, b) => a.boundingClientRect.top - b.boundingClientRect.top)[0];
-        const slug = hit?.target.getAttribute("data-slug");
-        if (slug) setActive(slug);
-      },
-      { rootMargin: "-28% 0px -55% 0px", threshold: 0.15 },
-    );
-    links.forEach((n) => io.observe(n));
-    return () => io.disconnect();
+    const links = Array.from(root.querySelectorAll<HTMLElement>("a[data-slug]"));
+    let frame = 0;
+
+    const selectNearestTitle = () => {
+      frame = 0;
+      const centerY = window.innerHeight / 2;
+      const nearest = links.reduce<{ distance: number; slug: string } | null>((best, link) => {
+        const rect = link.getBoundingClientRect();
+        const slug = link.dataset.slug;
+        if (!slug) return best;
+        const distance = Math.abs(rect.top + rect.height / 2 - centerY);
+        return !best || distance < best.distance ? { distance, slug } : best;
+      }, null);
+      if (nearest) setActive(nearest.slug);
+    };
+
+    const scheduleSelection = () => {
+      if (!frame) frame = window.requestAnimationFrame(selectNearestTitle);
+    };
+
+    selectNearestTitle();
+    window.addEventListener("scroll", scheduleSelection, { passive: true });
+    window.addEventListener("resize", scheduleSelection);
+    return () => {
+      window.removeEventListener("scroll", scheduleSelection);
+      window.removeEventListener("resize", scheduleSelection);
+      if (frame) window.cancelAnimationFrame(frame);
+    };
   }, [studies]);
 
   const current = studies.find((s) => s.slug === active) ?? studies[0];
